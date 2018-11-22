@@ -9,7 +9,7 @@ Merci de renseigner, pour chaque demande :
 Les développeurs ajouterons ensuite les informations suivantes : 
 * status (rejeté / en attente / accepté / fait)
 
-# Liste des fonstionnalités demandées
+# Liste des fonctionnalités demandées
 
 * cadiou / 2018-10-30 / dans le formulaire d'édition des jalons, ajout d'un lien vers chaque activité
 * cadiou / 2018-10-30 / dans le formulaire d'édition de la formation, ajout d'un lien vers la modification de chacun des modèles disponibles
