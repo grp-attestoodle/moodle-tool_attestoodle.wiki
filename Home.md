@@ -1,3 +1,4 @@
+![Logo Attestoodle](https://attestoodle.univ-lemans.fr/wp-content/uploads/2018/12/Attestoodle_logo_blanc_fond_transparent_rvb.png)
 **Bienvenue dans la documentation d'Attestoodle.**
 
 Pour une présentation générale du plugin, son actualité, etc, voir sa [page d'accueil](https://attestoodle.univ-lemans.fr/)
