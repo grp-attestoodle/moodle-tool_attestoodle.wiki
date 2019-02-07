@@ -121,4 +121,4 @@ pdfinfo : informations destinés à la génération du pdf représentant l'atte
 learnerid:identifiant de l'étudiant.  
 
 
-[[https://attestoodle.univ-lemans.fr/wp-content/uploads/2018/12/Attestoodle_logo_blanc_fond_transparent_rvb.png|alt=octocat]]
+[[https://attestoodle.univ-lemans.fr/wp-content/uploads/2018/12/Attestoodle_logo_blanc_fond_transparent_rvb.png|alt=test]]
