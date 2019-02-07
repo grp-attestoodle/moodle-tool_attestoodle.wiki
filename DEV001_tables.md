@@ -79,3 +79,32 @@ timecreated = la date de création du modèle.
 userid = le créateur du modèle ou le dernier utilisateur à avoir modifier le modèle.  
 timemodified = la date de modification.  
 
+### tool_attestoodle_train_style
+
+|  id     | trainingid | templateid  | grpcriteria1 | grpcriteria2 |
+|---------|------------|-------------|--------------|--------------|
+| int(10) | int(10)    | int(10)     | varchar(35)  | varchar(35)  |
+
+L'association modèle-formation. Un modèle peut être associé à plusieurs formations, une formation est associée à un seul modèle.
+
+id = Identifiant technique d'une relation  
+trainingid = identifiant de la formation  
+templateid = identifiant du modèle  
+grpcriteria1 = critère de regroupement des jalons validés (1er niveau)
+grpcriteria1 = critère de regroupement des jalons validés (2ieme niveau, nullable)
+
+### tool_attestoodle_tpl_detail
+
+|  id     | templateid | type        | data     |
+|---------|------------|-------------|----------|
+| int(10) | int(10)    | varchar(35) | longtext |
+
+Ensemble des paramétrages d'un modèle d'attestation.
+
+id = Identifiant technique d'un détail du modèle.  
+templateid = identifiant du modèle auquel appartient cet élément.  
+type = type du détail du modèle, une valeur parmi {activities, background, learnername, pagebreak, pagenumber, period, text, totalminutes, trainingname}  
+data = structure json portant les données du paramétrage.  
+
+
+
