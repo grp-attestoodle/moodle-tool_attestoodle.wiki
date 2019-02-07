@@ -106,5 +106,17 @@ templateid = identifiant du modèle auquel appartient cet élément.
 type = type du détail du modèle, une valeur parmi {activities, background, learnername, pagebreak, pagenumber, period, text, totalminutes, trainingname}  
 data = structure json portant les données du paramétrage.  
 
+### tool_attestoodle_tmp
 
+|  id     | trainingid  | fileinfo   | pdfinfo  | learnerid |
+|---------|-------------|------------|----------|-----------|
+| int(10) | int(10)     | longtext   | longtext | int(10)   |
+
+Table temporaire contenant l'ensemble des informations nécessaires à la génération d'un ensemble d'attestations
+
+id = Identifiant technique des enregistrements.  
+trainingid = identifiant de la formation.  
+fileinfo : informations du fichier à générer.  
+pdfinfo : informations destinés à la génération du pdf représentant l'attestation.  
+learnerid:identifiant de l'étudiant.  
 
