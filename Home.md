@@ -10,9 +10,9 @@ Quelle est votre situation ?
 Je suis :
 
 * **[personnel administratif](personnel-administratif)** 
-et j'ai, par exemple, besoin d'imprimer des attestations ;
+et j'ai, par exemple, besoin d'imprimer des [attestations](concept_attestation) ;
 * **[enseignant ou responsable pédagogique](enseignant)** 
-et on me demande de permettre la génération d'attestations pour les étudiants inscrits à ma formation. Comment déclarer ma formation, poser des jalons, …?
+et on me demande de permettre la génération d'attestations pour les étudiants inscrits à ma [formation](concept_formation). Comment déclarer ma formation, poser des [jalons](concept_jalon), …?
 * **[administrateur Moodle](administrateur_moodle)** 
 et j'ai besoin d'installer le plugin ou de le configurer ;
 * **[développeur](developpeur)**
