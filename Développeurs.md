@@ -1,1 +1,1 @@
-[Les tables du plugins](tables.html)
+[Les tables du plugins](tables)
