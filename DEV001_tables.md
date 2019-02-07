@@ -64,3 +64,18 @@ id = Identifiant technique des enregistrements.
 creditedtime = Nombre de minute crédité.  
 certificatid = tool_attestoodle_certif_log.id  
 moduleid = course_modules.id  
+
+### tool_attestoodle_template
+
+|  id     | name        | timecreated | userid  | timemodified|
+|---------|-------------|-------------|---------|-------------|
+| int(10) | varchar(35) | int(10)     | int(10) | int(10)     |
+
+Ensemble des modèles d'attestation, le modèle par défaut a pour nom ='Site'
+
+id = l'identifiant technique du modèle.  
+name = le nom du modèle.  
+timecreated = la date de création du modèle.  
+userid = le créateur du modèle ou le dernier utilisateur à avoir modifier le modèle.  
+timemodified = la date de modification.  
+
