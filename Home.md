@@ -9,12 +9,12 @@ Quelle est votre situation ?
 
 Je suis :
 
-* **[[personnel_administratif|personnel administratif]]** 
+* **[personnel administratif](personnel-administratif)** 
 et j'ai, par exemple, besoin d'imprimer des attestations ;
-* **[[enseignant|enseignant ou responsable pédagogique]]** 
+* **[enseignant ou responsable pédagogique](enseignant)** 
 et on me demande de permettre la génération d'attestations pour les étudiants inscrits à ma formation. Comment déclarer ma formation, poser des jalons, …?
-* **[[administrateur_moodle|administrateur Moodle]]** 
+* **[administrateur Moodle](administrateur_moodle)** 
 et j'ai besoin d'installer le plugin ou de le configurer ;
-* **[[developpeur|développeur]]**
+* **[développeur](developpeur)**
 et j'ai besoin d'en savoir plus sur la manière dont Attestoodle a été codé et sur les processus en place pour pouvoir contribuer au développement du projet.
 
