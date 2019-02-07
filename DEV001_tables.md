@@ -120,3 +120,5 @@ fileinfo : informations du fichier à générer.
 pdfinfo : informations destinés à la génération du pdf représentant l'attestation.  
 learnerid:identifiant de l'étudiant.  
 
+
+![test](https://attestoodle.univ-lemans.fr/wp-content/uploads/2018/12/Attestoodle_logo_blanc_fond_transparent_rvb.png)
