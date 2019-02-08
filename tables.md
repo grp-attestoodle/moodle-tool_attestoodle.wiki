@@ -1,3 +1,4 @@
+<p style='text-align: right;'> Your Text </p> 
 [retour sommaire développeur](developpeur)  
 Le plugin nécessite 9 tables
 * [tool_attestoodle_tpl_detail](#tool_attestoodle_tpl_detail)
