@@ -20,6 +20,12 @@ Pour nous aider au respect des règles de style de code nous utiliserons le plug
 | savepoints | (OK) exited with 0.  |
 | mustache | No relevant files found to process, free pass! |
 | grunt | Linted 972 files without errors |
+| phpunit | No PHPUnit tests to run, free pass! |
+| behat | No Behat features to run, free pass! |
+
+#### Remarques 
+grunt indique 972 files, car nous utilisons jquery.  
+Les tests phpunit et behat sont en cours de développements.  
 
 
 
