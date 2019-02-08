@@ -18,6 +18,9 @@ Pour nous aider au respect des règles de style de code nous utiliserons le plug
 | codechecker | (OK) exited with 0.  |
 | validate | (OK) exited with 0.  |
 | savepoints | (OK) exited with 0.  |
+| mustache | No relevant files found to process, free pass! |
+| grunt | Linted 972 files without errors |
+
 
 
 
