@@ -1,7 +1,9 @@
 [retour sommaire développeur](developpeur)  
 Le plugin nécessite 9 tables
-* [tool_attestoodle_tpl_detail](#-tool_attestoodle_tpl_detail)
+* [tool_attestoodle_tpl_detail](#tool_attestoodle_tpl_detail)
 * [tool_attestoodle_tmp](#tool_attestoodle_tmp)
+
+[Schéma](#Schéma)
 
 ### tool_attestoodle_training
 
@@ -124,6 +126,8 @@ trainingid = identifiant de la formation.
 fileinfo : informations du fichier à générer.  
 pdfinfo : informations destinés à la génération du pdf représentant l'attestation.  
 learnerid:identifiant de l'étudiant.  
+
+## Schéma
 
 
 ![schema](https://user-images.githubusercontent.com/26385729/52422098-aed41700-2af5-11e9-952c-bef80b1d0fec.png)
