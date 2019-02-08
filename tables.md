@@ -1,6 +1,6 @@
 [retour sommaire développeur](developpeur)
 Le plugin nécessite 9 tables
-* [tool_attestoodle_tmp](.#tool_attestoodle_tmp)
+* [tool_attestoodle_tmp](.###tool_attestoodle_tmp)
 
 ### tool_attestoodle_training
 
