@@ -1,5 +1,5 @@
   [retour sommaire développeur](developpeur)
-<p align="right"><a href="./developpeur.md"> sommaire </a></p>
+<p align="right"><a href="./developpeur"> sommaire </a></p>
 
 Le plugin nécessite 9 tables
 * [tool_attestoodle_tpl_detail](#tool_attestoodle_tpl_detail)
