@@ -1,6 +1,10 @@
 # Les tables <p align="right"><a href="./developpeur"> sommaire </a></p>
 
 Le plugin nécessite 9 tables
+* [tool_attestoodle_training](#tool_attestoodle_training)
+* [tool_attestoodle_milestone](#tool_attestoodle_milestone)
+* [tool_attestoodle_launch_log](#tool_attestoodle_launch_log)
+* [tool_attestoodle_certif_log](#tool_attestoodle_certif_log)
 * [tool_attestoodle_tpl_detail](#tool_attestoodle_tpl_detail)
 * [tool_attestoodle_tmp](#tool_attestoodle_tmp)
 
