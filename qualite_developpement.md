@@ -27,6 +27,7 @@ Pour nous aider au respect des règles de style de code nous utiliserons le plug
 grunt indique 972 files, car nous utilisons jquery.  
 Les tests phpunit et behat sont en cours de développements.  
 
+Suite à la soumission à Moodle.org, le plugin est accepté par Moodle.
 
 
 
