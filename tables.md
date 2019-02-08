@@ -7,6 +7,7 @@ Le plugin nécessite 9 tables
 * [tool_attestoodle_certif_log](#tool_attestoodle_certif_log)
 * [tool_attestoodle_value_log](#tool_attestoodle_value_log)
 * [tool_attestoodle_template](#tool_attestoodle_template)
+* [tool_attestoodle_train_style](#tool_attestoodle_train_style)
 * [tool_attestoodle_tpl_detail](#tool_attestoodle_tpl_detail)
 * [tool_attestoodle_tmp](#tool_attestoodle_tmp)
 
