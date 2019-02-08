@@ -1,4 +1,4 @@
-[Structure du plugin](structure_plugin)
+[Structure du plugin](structure_plugin)  <p align="right"><a href="./Home"> Retour </a></p>
 
 [Diagramme de classe](diagramme_classes)
 
