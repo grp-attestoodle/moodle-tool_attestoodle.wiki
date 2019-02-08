@@ -1,4 +1,4 @@
-[retour sommaire développeur](developpeur)  
+<p style="text-align:right";>[retour sommaire développeur](developpeur)</p>  
 Le plugin nécessite 9 tables
 * [tool_attestoodle_tpl_detail](#tool_attestoodle_tpl_detail)
 * [tool_attestoodle_tmp](#tool_attestoodle_tmp)
