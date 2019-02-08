@@ -21,4 +21,4 @@ La suite des développements fut réalisé sur un mode fonctionnelle, sans intro
  * Ajout de filtre sur les activités
  * Suppression de tous les chargements complet de table en mémoire (version du 07 février 2019)
 
-Diagramme de classe au format DIA [attest_classes_complet.zip](https://github.com/grp-attestoodle/moodle-tool_attestoodle/files/2844487/attest_classes_complet.zip)
+Vous pouvez télécharger le diagramme de classe au format DIA zippé [ici](https://github.com/grp-attestoodle/moodle-tool_attestoodle/files/2844487/attest_classes_complet.zip)
