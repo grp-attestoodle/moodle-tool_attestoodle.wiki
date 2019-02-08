@@ -1,6 +1,7 @@
 <p align="right"><a href="./Home"> Retour </a></p>
 
-[Structure du plugin](structure_plugin)
+[Structure du plugin](structure_plugin)  
+ *Présentation du type de plugin et de l'organisation des sources*
 
 [Diagramme de classe](diagramme_classes)
 
