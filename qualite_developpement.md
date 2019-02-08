@@ -29,5 +29,7 @@ Les tests phpunit et behat sont en cours de développements.
 
 Suite à la soumission à Moodle.org, le plugin est accepté par Moodle en attirant notre attention sur le non usage de l'API PRIVACY (prise en charge du Règlement Général sur la Protection des Données à partir de Moodle 3.5) 
 
+Le code est correctement documenté, vous pouvez utiliser 'phpxref' sur les sources pour exploiter la phpdoc.
+
 
 
