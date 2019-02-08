@@ -1,2 +1,3 @@
 en construction  
-[retour sommaire développeur](developpeur)
+# Structure du plugin <p align="right"><a href="./developpeur"> Retour </a></p>
+Il s'agit d'un plugin de type admin/tool  
