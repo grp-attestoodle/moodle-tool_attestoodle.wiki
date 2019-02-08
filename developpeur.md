@@ -1,8 +1,8 @@
 [Structure du plugin](structure_plugin)
 
-[Les tables du plugins et schéma](tables)
-
 [Diagramme de classe](diagramme_classes)
+
+[Les tables du plugins et schéma](tables)
 
 [Diagramme de navigation](diagramme_navigation)
 
