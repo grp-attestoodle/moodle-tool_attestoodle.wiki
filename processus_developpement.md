@@ -15,7 +15,7 @@ Un quatrième type de développement existe, labellisé _warning_ : il concerne 
 ### Les branches
 Quelque soit le type des nouveaux développements, ceux-ci doivent être fait sur une nouvelle branche **git** créée à partir de la branche **develop**. Cette nouvelle branche doit respectée le nommage suivant :
 `issue_[n° issue]_[type de développement]`
-où _type de développement_ aura la correspondance suivante :
+où [_type de développement_] aura la correspondance suivante :
 * **feature** pour les nouvelles fonctionnalités
 * **bugfix** pour les corrections de bugs
 * **perf** pour les améliorations de performances
@@ -23,10 +23,16 @@ où _type de développement_ aura la correspondance suivante :
 
 
 ### Les Pull requests
-une fois que OK, pull request vers la branche develop. Vérification par l'équipe technique, échanges éventuels. Si tout est OK -> pull request acceptée. 
+Une fois les nouveaux développements convenablement testés et jugés terminés, une **pull request** peut être initiée vers la branche **develop**. 
+
+L'équipe technique vérifiera alors la bonne mise en oeuvre de la solution technique. Si nécessaire, des échanges pourront se faire dans les _commentaires_ de la pull request afin d'apporter des éclaircissements ou appliquer des correctifs éventuels dans de nouveaux commits. 
+
+Ces étapes terminées, la pull request pourra être acceptée. 
 
 ### Fermeture de l'issue
-"Corrigé sur develop, (commit xxx)"
+Après acceptation de la pull request, l'_issue_ incriminée sera close par l'équipe technique en indiquant en commentaire la branche destinatrice de la pull request (en principe **develop**) et le commit concerné sous la forme suivante :
+
+`Corrigé sur [nom de la branche] (commit [identifiant de commit])`
 
 ### Merge dans master
 Si OK et périodiquement, merge de la develop dans la master avec upgrade du numéro de release et du numéro de version, puis nouveau tag. 
