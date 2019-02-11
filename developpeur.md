@@ -16,3 +16,4 @@
  *Critères de qualité respectés lors du développement*
 
 [Processus de développement](processus_developpement)
+ *Organisation et règles du projet autour du travail de développement, pour ce plugin*
