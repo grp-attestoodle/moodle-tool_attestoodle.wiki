@@ -1,19 +1,20 @@
 <p align="right"><a href="./Home"> Retour </a></p>
 
-[Structure du plugin](structure_plugin)  
+[Structure du plugin](structure_plugin)<br/> 
  *Présentation du type de plugin et de l'organisation des sources*
 
-[Diagramme de classe](diagramme_classes)  
+[Diagramme de classe](diagramme_classes)<br/> 
  *Diagramme UML des classes et historique du projet*
 
-[Les tables du plugins et schéma](tables)  
+[Les tables du plugins et schéma](tables)<br/>
  *Présentation détaillé des tables du plugin et schéma*
 
-[Diagramme de navigation](diagramme_navigation)  
+[Diagramme de navigation](diagramme_navigation)<br/> 
  *Diagramme d'enchaînement des écrans*
 
-[Qualités des développements](qualite_developpement)
+[Qualités des développements](qualite_developpement)<br/>
  *Critères de qualité respectés lors du développement*
 
-[Processus de développement](processus_developpement)
+[Processus de développement](processus_developpement)<br/>
  *Organisation et règles du projet autour du travail de développement, pour ce plugin*
+
