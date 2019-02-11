@@ -1,8 +1,9 @@
-en construction
 <p align="right"><a href="./developpeur"> Retour </a></p>
 
 ## Processus de développement
 L'utilisation de **git** s'est imposée dans un soucis de suivi rigoureux du code source et de son _versionning_. Afin de permettre une lisibilité la plus claire possible de l'avancée des développements et de pouvoir gérer les éventuelles régressions, le suivi strict du présent processus de développement est requis. 
+
+_NB : ce processus est sujet à être modifié à l'avenir_
 
 ### 1. Les issues
 Aucun développement ne doit être initialisé sans qu'il ne réfère à une _issue_ GitHub. Il est possible de commencer un développement à partir d'une issue existante ou bien d'en saisir une nouvelle si celle-ci est absente de la liste. Ont été définis 3 types de développements possibles, chacun pouvant être labellisé en fonction de son importance :
