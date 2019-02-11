@@ -13,7 +13,14 @@ Aucun développement ne doit être initialisé sans qu'il ne réfère à une _is
 Un quatrième type de développement existe, labellisé _warning_ : il concerne les problèmes d'ordre qualitatif pour le code sans qu'ils n'empêchent le produit de fonctionner. C'est le cas par exemple des _VIOLATION_ et _WARNING_ retournées par Travis-CI, ou bien les _ERROR STACK_ remontées directement par Moodle (notamment lorsque le paramètre "Messages de débogage" dans l'_Administration du site_ est définit à "Développeur"). 
 
 ### Les branches
-Nouvelles branches pour chaque feature
+Quelque soit le type des nouveaux développements, ceux-ci doivent être fait sur une nouvelle branche **git** créée à partir de la branche **develop**. Cette nouvelle branche doit respectée le nommage suivant :
+`issue_[n° issue]_[type de développement]`
+où _type de développement_ aura la correspondance suivante :
+* **feature** pour les nouvelles fonctionnalités
+* **bugfix** pour les corrections de bugs
+* **perf** pour les améliorations de performances
+* **warning** pour les warnings. A noté que, pour ce dernier point, il n'est pas indispensable de créer une nouvelle branche : ces corrections peuvent être intégrées lors d'autres développement mais devront, dans ce cas, faire l'objet d'un **commit spécifique mensionnant l'issue concernée**. 
+
 
 ### Les Pull requests
 une fois que OK, pull request vers la branche develop. Vérification par l'équipe technique, échanges éventuels. Si tout est OK -> pull request acceptée. 
