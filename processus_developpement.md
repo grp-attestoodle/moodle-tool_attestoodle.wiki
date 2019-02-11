@@ -28,11 +28,13 @@ où [_type de développement_] aura la correspondance suivante :
 
 
 ### 3. Les Pull requests
-Une fois les nouveaux développements convenablement testés et jugés terminés, une **pull request** peut être initiée vers la branche **develop**. 
+Une fois les nouveaux développements convenablement testés et jugés terminés, une **pull request** peut être initiée (voir https://help.github.com/articles/creating-a-pull-request/) vers la branche **develop**. 
 
 L'équipe technique vérifiera alors la bonne mise en oeuvre de la solution technique. Si nécessaire, des échanges pourront se faire dans les _commentaires_ de la pull request afin d'apporter des éclaircissements ou appliquer des correctifs éventuels dans de nouveaux commits. 
 
 Ces étapes terminées, la pull request pourra être acceptée. 
+
+Pour une documentation plus globale sur les *pull request* : https://help.github.com/categories/collaborating-with-issues-and-pull-requests/
 
 ### 4. Fermeture de l'issue
 Après acceptation de la pull request, l'_issue_ incriminée sera close par l'équipe technique en indiquant en commentaire la branche destinatrice de la pull request (en principe **develop**) et le commit concerné sous la forme suivante :
