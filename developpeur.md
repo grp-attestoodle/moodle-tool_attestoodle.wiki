@@ -12,7 +12,7 @@
 [Diagramme de navigation](diagramme_navigation)  
  *Diagramme d'enchaînement des écrans*
 
-[Qualités des développements](qualite_developpement)  
+[Qualités des développements](qualite_developpement)
  *Critères de qualité respectés lors du développement*
 
 [Processus de développement](processus_developpement)
