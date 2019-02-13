@@ -17,7 +17,7 @@ Le bouton _Retour à la catégorie_ devient **Liste des formations**, qui renvoi
 Par défaut, la formation porte le même nom que sa _Catégorie de cours_ correspondante. Ce nom est utilisée sur les différentes pages d'Attestoodle ainsi que sur les attestations générées. Le champ **Nom de la Formation** permet de personnaliser ce nom. Si ce champ est laissé vide, Attestoodle utilisera alors le nom de la _Catégorie de cours_.
 
 ## Modèle d'attestation d'une formation
-Le champ **Modèle d'attestation** permet de sélectionner le modèle d'attestation à utiliser pour cette formation. Ce modèle doit être créé au préalable pour apparaître dans la liste déroulante. Il est cependant possible de créer un nouveau modèle en cliquant sur le bouton **Créer un nouveau modèle**. 
+Le champ **Modèle d'attestation** permet de sélectionner le [modèle d'attestation](template) à utiliser pour cette formation. Ce modèle doit être créé au préalable pour apparaître dans la liste déroulante. Il est cependant possible de créer un nouveau modèle en cliquant sur le bouton **Créer un nouveau modèle**. 
 
 _NB : Après la création et l'enregistrement d'un nouveau modèle, pensez à raffraichir la page des_ Paramètres d'une formation _pour voir apparaître le nouveau modèle dans la liste déroulante._
 
