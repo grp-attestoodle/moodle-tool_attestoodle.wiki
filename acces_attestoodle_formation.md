@@ -27,4 +27,4 @@ Lors de la consultation d'une catégorie, le **menu option** contient un lien **
 
 [insérer screenshot]
 
-Ce lien renvoie vers les **[paramètres de la formation](training_parameters)** correspondante à la catégorie consultée.
+Ce lien renvoie vers les [paramètres de la formation](training_parameters) correspondante à la catégorie consultée.
