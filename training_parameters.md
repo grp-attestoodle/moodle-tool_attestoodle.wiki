@@ -13,6 +13,10 @@ Pour déclarer une _Catégorie de cours_ comme étant une formation Attestoodle,
 
 Le bouton _Retour à la catégorie_ devient **Liste des formations**, qui renvoie vers la [liste des formations Attestoodle](trainings_list).
 
+L'encart grisé en bas de page contient deux liens :
+* **Rapport global de la formation** permettant d'accéder au [rapport global](global_report)
+* **Gérer les jalons** permettant d'accéder à la [gestion des jalons](manage_milestones)
+
 ## Nom d'une formation
 Par défaut, la formation porte le même nom que sa _Catégorie de cours_ correspondante. Ce nom est utilisée sur les différentes pages d'Attestoodle ainsi que sur les attestations générées. Le champ **Nom de la Formation** permet de personnaliser ce nom. Si ce champ est laissé vide, Attestoodle utilisera alors le nom de la _Catégorie de cours_.
 
