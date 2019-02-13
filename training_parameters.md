@@ -32,6 +32,8 @@ Le premier permet de regrouper les activités validées en fonction de leurs sim
 
 En définissant le _Regroupement niveau 2_ il est possible d'obtenir des détails supplémentaires pour chaque _Regroupement_ définit au _niveau 1_. Déclarer **Activité** par exemple permettra d'avoir la liste complète des activités regroupées par _Cours_ ou _Type d'activité_ (en fonction du critère définit en _Regroupement niveau 1_). 
 
+_NB : Les regroupements niveau 1 et 2 ne peuvent pas être identiques._
+
 **Exemples :**
 - Regroupement niveau 1 = Cours
 - Regroupement niveau 2 = Activité
