@@ -1,1 +1,3 @@
+# Installation du plug-in
+
 Le plug-in peut être retrouvé dans le _[Moodle plugin repository](https://moodle.org/plugins/tool_attestoodle)_ officiel. Cette page vous permettra d’installer le plug-in sur une plateforme Moodle comme tout autre plug-in. Voir le chapitre _[Installation de plug-in](https://docs.moodle.org/3x/fr/Installation_de_plugins#Installation_d.27un_plugin)_ sur Moodle.org pour plus de renseignements.
