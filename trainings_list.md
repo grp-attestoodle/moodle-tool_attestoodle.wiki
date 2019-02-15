@@ -2,6 +2,8 @@ _Page en construction_
 
 # Liste des formations
 
+> _Pour savoir comment accéder à la liste des formations, voir la page [Accéder à Attestoodle](acces_attestoodle_formation) ou la page [Paramètres d'une formation](training_parameters)._
+
 [insérer screenshot]
 
 Chaque ligne du tableau correspond à une [formation Attestoodle](concept_formation). La colonne **Nom** liste les noms des formations déclarées dans Attestoodle : le lien renvoie vers la page de _Catégorie de cours_ correspondante. La colonne **Arborescence** représente le nom de la _Catégorie de cours_ correspondante, déclarée dans Moodle, ainsi que ses catégories parentes le cas échéant. La colonne **Description** affiche la description d'une catégorie, déclarée optionnellement dans Moodle. 
