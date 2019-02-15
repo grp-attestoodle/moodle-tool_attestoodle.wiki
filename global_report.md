@@ -1,10 +1,12 @@
+_Page en construction_
+
 # Rapport global de la formation
 
-[insérer screen]
+![12_rapport_global](https://user-images.githubusercontent.com/31622244/52852365-a8a6f180-3118-11e9-8422-18fdb60ae9e2.png)
 
-La page de rapport global affiche l'ensemble des apprenants de la formation, c'est-à-dire les étudiants inscrits à **au moins un** _Cours_ dans la _Catégorie de cours_ correspondante. L'inscription à un cours est un concept propre à Moodle. 
+Une fois la formation démarrée il est possible de suivre l’avancement des apprenants inscrits. Un apprenant est considéré comme inscrit à la formation s’il est inscrit à **au moins un** des _Cours_ de la _Catégorie de cours_ correspondante à la formation. Cette gestion se fait au sein de Moodle et non d’Attestoodle. Voir le chapitre [Inscription au cours sur Moodle.org](https://docs.moodle.org/3x/fr/Inscriptions_au_cours) pour plus de renseignements.
 
-Pour chaque étudiant sont affichés ses nom et prénom ainsi que le **Temps total des jalons validés**, autrement dit le cumul des temps jalons, sur la période sélectionner. Cette période est modifiable dans le formulaire présent dans l'encart grisé (voir ci-dessous). Il est également possible d'accéder au [Rapport détaillé d'un apprenant](detailled_report) en cliquant sur le lien **Détails** en fin de ligne. 
+Il est possible depuis cette page d’accéder au [Rapport détaillé d'un apprenant](detailled_report) en cliquant sur le lien **Détails**. Il est également possible de générer les fichiers d’attestations en lot, c’est-à-dire pour tous les stagiaires inscrits à la formation
 
 ## Filtrer par période
 
