@@ -1,5 +1,3 @@
-_Page en construction_
-
 <p align="right"><a href="./personnel-administratif">Retour</a></p>
 
 # Accéder à Attestoodle
