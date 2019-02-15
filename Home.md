@@ -14,7 +14,7 @@ Je suis :
 
 * **[personnel administratif](personnel-administratif)** 
 et j'ai, par exemple, besoin d'imprimer des [attestations](concept_attestation) ;
-* **[enseignant ou responsable pédagogique](enseignant)** 
+* **[enseignant ou responsable pédagogique](pedagogical_manager)** 
 et on me demande de permettre la génération d'attestations pour les étudiants inscrits à ma [formation](concept_formation). Comment déclarer ma formation, poser des [jalons](concept_jalon), …?
 * **[administrateur Moodle](administrateur_moodle)** 
 et j'ai besoin d'installer le plugin ou de le configurer ;
