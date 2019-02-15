@@ -2,7 +2,7 @@ _Page en construction_
 
 # Paramètres d'une formation
 
-> Pour savoir comment accéder aux paramètres d'une formation, voir la page [Accéder à Attestoodle](acces_attestoodle_formation#page-catégorie-de-cours)
+> _Pour savoir comment accéder aux paramètres d'une formation, voir la page [Accéder à Attestoodle](acces_attestoodle_formation#page-catégorie-de-cours) ou la page [Liste des formations](trainings_list)._
 
 [insérer screen pas encore déclarée]
 
