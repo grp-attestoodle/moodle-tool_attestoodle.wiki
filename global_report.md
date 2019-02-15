@@ -1,5 +1,3 @@
-_Page en construction_
-
 # Rapport global de la formation
 
 ![12_rapport_global](https://user-images.githubusercontent.com/31622244/52852365-a8a6f180-3118-11e9-8422-18fdb60ae9e2.png)
