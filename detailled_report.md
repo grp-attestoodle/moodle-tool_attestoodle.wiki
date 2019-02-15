@@ -1,1 +1,3 @@
 # Rapport détaillé d'un apprenant
+
+Le **rapport détaillé d’un apprenant** liste tous les jalons qu’il a validé sur la période sélectionnée grâce au formulaire dans l'encart grisé. Ce formulaire de date de début et de date et le même que celui présent sur la page [rapport global d'une formation](global_report). Par défaut ces dates sont les mêmes que celles ayant été préalablement définis lors de la consultation du rapport global. Si aucune date n'était définie alors la période par défaut sera du 1er janvier au 31 décembre de l'année courrante.
