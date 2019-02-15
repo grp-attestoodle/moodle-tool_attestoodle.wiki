@@ -41,7 +41,7 @@ Après acceptation de la pull request, l'_issue_ incriminée sera close par l'é
 
 `Corrigé sur [nom de la branche] (commit [identifiant de commit])`
 
-### 5. Merge dans mastere
+### 5. Merge dans master
 Périodiquement, l'équipe technique mettra à jour, directement sur la branche _develop_, le _numéro de release_ et le _numéro de version_ contenus dans le fichier **version.php**. Un merge de cette branche vers la branche **master**
 pourra alors être fait, suivi d'un **tag** sur le commit dudit merge. Ce tag aura le même numéro que le numéro de release nouvellement mis à jour. 
 
