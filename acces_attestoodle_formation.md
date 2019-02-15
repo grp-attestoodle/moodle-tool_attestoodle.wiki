@@ -1,5 +1,3 @@
-<p align="right"><a href="./personnel-administratif">Retour</a></p>
-
 # Accéder à Attestoodle
 
 En fonction de vos rôles et permissions, il est possible d'accéder aux fonctionnalités d'Attestoodle de trois manières différentes.
