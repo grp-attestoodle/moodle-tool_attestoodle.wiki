@@ -6,12 +6,9 @@ _Page en construction_
 
 Une fois la formation démarrée il est possible de suivre l’avancement des apprenants inscrits. Un apprenant est considéré comme inscrit à la formation s’il est inscrit à **au moins un** des _Cours_ de la _Catégorie de cours_ correspondante à la formation. Cette gestion se fait au sein de Moodle et non d’Attestoodle. Voir le chapitre [Inscription au cours sur Moodle.org](https://docs.moodle.org/3x/fr/Inscriptions_au_cours) pour plus de renseignements.
 
-Il est possible depuis cette page d’accéder au [Rapport détaillé d'un apprenant](detailled_report) en cliquant sur le lien **Détails**. Il est également possible de générer les fichiers d’attestations en lot, c’est-à-dire pour tous les stagiaires inscrits à la formation
+Il est possible depuis cette page d’accéder au [Rapport détaillé d'un apprenant](detailled_report) en cliquant sur le lien **Détails**. Il est également possible de [générer les fichiers d’attestations en lot](generate_certificate), c’est-à-dire pour tous les stagiaires inscrits à la formation.
 
 ## Filtrer par période
+Le formulaire dans l'encart grisé permet de définir une date de début et une date de fin. Ces dates définissent la **période** que l'on souhaite voir apparaître sur le rapport. Les **temps totaux validés**, qui apparaissent dans le tableau, correspondent alors au **cumul des temps jalons validés** par un apprenant pendant la période concernée. C'est également cette période qui sera pris en compte lors de la [génération des attestations](generate_certificate). 
 
-
-## Génération d'attestations en lot
-
-
-## Téléchargement d'attestations en lot
+Par défaut, la période est définit du 1er janvier au 31 décembre de l'année courrante.
