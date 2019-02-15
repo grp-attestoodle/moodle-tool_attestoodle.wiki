@@ -1,6 +1,6 @@
 ## Installation
 
-* Première [installation](installation)
+* Première [installation](plugin_installation)
 
 ## Mise à jour
 
