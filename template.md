@@ -1,6 +1,10 @@
+_Page en construction_
+
 # Les modèles d'attestation
 
 ## Création d’un modèle d’attestation
+
+> _Pour savoir comment accéder à la création d'un modèle d'attestation, voir la page [Liste des modèles d'attestation](templates_list) ou la page [Paramètres d'une formation](training_parameters)._
 
 Un _modèle d’attestation_ sert à personnaliser la mise en forme et le rendu final des fichiers d’attestation. Ils sont identifiés par leur nom. Chaque modification du nom génère un nouveau modèle.
 
