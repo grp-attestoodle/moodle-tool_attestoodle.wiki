@@ -110,7 +110,8 @@ Il est possible de dupliquer les modèles qui ne sont pas encore utilisés. Il s
 
 ## Supprimer un modèle
 
-On ne peut supprimer que les modèles qui ne sont pas utilisés. Pour cela il suffit de se rendre sur la liste des modèles d’attestation et de cliquer sur l’icône corbeille sur la ligne du modèle à supprimer.
+On ne peut supprimer que les modèles qui ne sont pas utilisés. Pour cela il suffit de se rendre sur la [liste des modèles d'attestation](templates_list) et de cliquer sur l’icône corbeille sur la ligne du modèle à supprimer.
+
 ## Prévisualisation d’un modèle (Aperçu)
 
 Deux prévisualisations existes :
