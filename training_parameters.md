@@ -1,17 +1,15 @@
-_Page en construction_
-
 # Paramètres d'une formation
 
 > _Pour savoir comment accéder aux paramètres d'une formation, voir la page [Accéder à Attestoodle](acces_attestoodle_formation#page-catégorie-de-cours) ou la page [Liste des formations](trainings_list)._
 
-[insérer screen pas encore déclarée]
+![05_declare_training](https://user-images.githubusercontent.com/31622244/54039523-70e51400-41c3-11e9-854f-08ceb5268598.png)
 
 Cliquer sur le bouton **Retour à la catégorie** renvoie vers la page de la _Catégorie de cours_ ciblée. Le formulaire permet quant à lui de déclarer une formation.
 
 ## Déclarer une formation
 Pour déclarer une _Catégorie de cours_ comme étant une formation Attestoodle, il suffit de cocher la case **Cette catégorie est une formation** puis de valider le formulaire en cliquant sur **Enregistrer**. De nouveaux paramètres sont alors disponibles pour la formation nouvellement créée. 
 
-[insérer screen déclarée]
+![06_confirm_declare_training](https://user-images.githubusercontent.com/31622244/54039535-7b9fa900-41c3-11e9-8a0f-5928d573383c.png)
 
 Le bouton _Retour à la catégorie_ devient **Liste des formations**, qui renvoie vers la [liste des formations Attestoodle](trainings_list).
 
@@ -42,13 +40,13 @@ _NB : Les regroupements niveau 1 et 2 ne peuvent pas être identiques._
 
 **Exemples :**
 - Regroupement niveau 1 = Cours
-- Regroupement niveau 2 = Activité
+- Regroupement niveau 2 = _Non défini_
 
-[insérer screen tableau correspondant]
+![18_regroupement_cours](https://user-images.githubusercontent.com/31622244/54039613-ae49a180-41c3-11e9-8e2c-275d6d72b7a9.png)
 
 ***
 
-- Regroupement niveau 1 = Type d'activité
-- Regroupement niveau 2 = Cours
+- Regroupement niveau 1 = Cours
+- Regroupement niveau 2 = Activité
 
-[insérer screen tableau correspondant]
+![19_regroupement_cours_activites](https://user-images.githubusercontent.com/31622244/54039637-bd305400-41c3-11e9-8169-25cb532035b6.png)
