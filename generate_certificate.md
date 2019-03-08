@@ -7,7 +7,7 @@ L'objectif final du plug-in est d'éditer des attestations de suivi de formation
 Il ne peut exister qu'une seule attestation pour un apprenant, une formation et une période donnés.
 
 ## Génération pour un seul apprenant
-Sur la page de [rapport détaillé d'un apprenant](detailed_report), le lien **Générer l'attestation** sous le(s) tableau(x) de formation permet de **générer le fichier PDF sur le serveur**. Ce fichier (cette attestation) concerne alors la formation sous laquelle est placé le lien, l'apprenant que l'on est en train de visionner, et la période définit dans le formulaire. 
+Sur la page de [rapport détaillé d'un apprenant](detailled_report), le lien **Générer l'attestation** sous le(s) tableau(x) de formation permet de **générer le fichier PDF sur le serveur**. Ce fichier (cette attestation) concerne alors la formation sous laquelle est placé le lien, l'apprenant que l'on est en train de visionner, et la période définit dans le formulaire. 
 
 Une fois le fichier généré (et donc stocké sur le serveur) il est possible de le **télécharger** en cliquant sur le lien **Télécharger l'attestation**. Ce lien n'est présent que si une attestation existe pour l'apprenant, la formation et la période définis.
 
