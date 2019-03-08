@@ -14,4 +14,4 @@ Les trois icônes en bout de ligne permettent de gérer les modèles :
 * [insérer icone oeil] : Permet d'avoir un [aperçu du modèle](template#prévisualisation-dun-modèle-aperçu)
 * [insérer icone modif] : Permet de [modifier le modèle](template#les-éléments-dun-modèle)
 
-*_NB : le modèle par défaut **Site** ne peut pas être supprimé_
+*_NB : les modèles qui sont associés à des formations, ainsi que le modèle par défaut **Site**, ne peuvent pas être supprimé._
