@@ -12,6 +12,8 @@ Le modèle par défaut (appelé **Site**) n’est pas supprimable et les nouveau
 
 ### _Les éléments d’un modèle_
 
+![ecran8a](https://user-images.githubusercontent.com/31622244/54040634-25803500-41c6-11e9-85a8-23e05aa053a5.png)
+
 ### L’image de fond
 
 Elle est optionnelle, mais si elle est présente elle détermine le format d’affichage : le modèle sera au format portrait si l’image est plus haute que large, sinon il sera au format paysage.
@@ -46,10 +48,14 @@ Ces informations seront placées au début de chaque page ou uniquement sur la p
 
 ### Les informations après le tableau
 
+![ecran8b](https://user-images.githubusercontent.com/31622244/54040661-39c43200-41c6-11e9-99db-f4c39daba955.png)
+
 Généralement on placera ici les attaches de signatures, à l’aide des littéraux.
 Ces informations peuvent être affichées uniquement sur la dernière page ou bien sur toutes les pages.
 
 ### Le numéro de page
+
+![ecran8c](https://user-images.githubusercontent.com/31622244/54040720-56606a00-41c6-11e9-9ba7-f9356dbba206.png)
 
 C’est un élément optionnel dont l’affichage est géré indépendamment des 2 groupes ci-dessus.
 Son affichage sera selon votre choix :
