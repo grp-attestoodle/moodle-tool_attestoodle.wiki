@@ -4,11 +4,14 @@ _Page en construction_
 
 > _Pour savoir comment accéder à la liste des modèles d'attestation, voir la page [Accéder à Attestoodle](acces_attestoodle_formation)_
 
-[insérer screenshot]
+![ecran7](https://user-images.githubusercontent.com/31622244/54040001-9aeb0600-41c4-11e9-802e-cfcdc723b59e.png)
 
 Chaque ligne du tableau correspond à un [modèle d'attestation](concept_modele). La colonne **Nom** liste les noms des modèles déclarés dans Attestoodle.
 
-Les deux icônes en bout de ligne permettent de gérer les modèles :
+Les trois icônes en bout de ligne permettent de gérer les modèles :
 
+* [insérer icone poubelle] : Permet de supprimer le modèle*
 * [insérer icone oeil] : Permet d'avoir un [aperçu du modèle](template#prévisualisation-dun-modèle-aperçu)
 * [insérer icone modif] : Permet de [modifier le modèle](template#les-éléments-dun-modèle)
+
+*_NB : le modèle par défaut **Site** ne peut pas être supprimé_
