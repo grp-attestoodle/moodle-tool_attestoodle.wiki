@@ -48,7 +48,7 @@ Ensemble des demandes de génération de certificat, stock les générations ind
 id = Identifiant technique d'un lancement de génération d'attestation  
 timegenerated = Timestamp de la date de lancement  
 begindate = Timesatmp désignant la date de début de la période concernant l'attestation  
-begindate = Timesatmp désignant la date de fin de la période concernant l'attestation  
+enddate = Timesatmp désignant la date de fin de la période concernant l'attestation  
 comment = Commentaire associé à la demande de génération  
 operatorid  =  user.id L'Utilisateur qui à réalisé la demande de génération d'attestation 
 
