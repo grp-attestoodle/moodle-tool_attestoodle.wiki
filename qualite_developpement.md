@@ -12,9 +12,9 @@ Pour nous aider au respect des règles de style de code nous utiliserons le plug
 
 |  Modules Travis  moodle-plugin-ci | Résultat              |
 |-----------------------------------|-----------------------|
-| phplint                           | No syntax error found |
-| phpcpd                            | 0.00% duplicated lines out of 8683 total lines of code. |
-| phpmd  | FOUND 0 ERRORS AND 18 VIOLATIONS |
+| phplint                           | 43 files. No syntax error found |
+| phpcpd                            | 0.00% duplicated lines out of 9764 total lines of code. |
+| phpmd  | FOUND 0 ERRORS AND 30 VIOLATIONS |
 | codechecker | (OK) exited with 0.  |
 | validate | (OK) exited with 0.  |
 | savepoints | (OK) exited with 0.  |
