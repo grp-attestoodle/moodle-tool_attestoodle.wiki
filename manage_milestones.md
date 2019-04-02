@@ -18,4 +18,5 @@ Une fois le formulaire validé, un récapitulatif des jalons ajoutés/modifiés/
 
 Une fois les jalons enregistrés, les stagiaires peuvent commencer à suivre les cours sur la plateforme pour [valider les jalons](validate_milestone). 
 
+## Supprimer un jalon
 Il est possible de supprimer un jalon en affectant une valeur de 0 au temps crédité.
