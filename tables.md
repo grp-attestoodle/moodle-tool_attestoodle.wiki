@@ -1,6 +1,6 @@
 ### Les tables <p align="right"><a href="./developpeur"> Retour </a></p>
 
-Le plugin nécessite 9 tables
+Le plugin nécessite 10 tables
 * [tool_attestoodle_training](#tool_attestoodle_training)
 * [tool_attestoodle_milestone](#tool_attestoodle_milestone)
 * [tool_attestoodle_launch_log](#tool_attestoodle_launch_log)
@@ -10,6 +10,7 @@ Le plugin nécessite 9 tables
 * [tool_attestoodle_train_style](#tool_attestoodle_train_style)
 * [tool_attestoodle_tpl_detail](#tool_attestoodle_tpl_detail)
 * [tool_attestoodle_tmp](#tool_attestoodle_tmp)
+* [tool_attestoodle_user_style](#tool_attestoodle_user_style)
 
 [Schéma](#Schéma)
 
