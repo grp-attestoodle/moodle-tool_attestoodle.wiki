@@ -2,7 +2,7 @@
 
 > _Pour savoir comment accéder à la gestion des jalons d'une formation, voir la page [Liste des formations](trainings_list) ou la page [Paramètres d'une formation](training_parameters)._
 
-La page de gestion des jalons d’une formation liste toutes les activités déclarées dans la catégorie de cours correspondante. Ces activités sont regroupées par cours.
+La page de gestion des jalons d’une formation liste toutes les activités avec suivi d'achèvement, déclarées dans la catégorie de cours correspondante. Ces activités sont regroupées par cours.
 
 Il est possible de filtrer les activités pour n’afficher que celles répondant à certains critères. Chaque cours est suffixé du nombre d’activités affichées à l’écran sur le nombre total d’activités disponibles pour ce cours.
 
