@@ -1,5 +1,3 @@
-_Page en construction_
-
 # Les modèles d'attestation
 
 ## Création d’un modèle d’attestation
