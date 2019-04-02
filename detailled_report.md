@@ -11,3 +11,5 @@ Le tableau liste donc tous les jalons que l'apprenant a validé dans sa formatio
 ## Personnalisation de l'attestation
 
 Le formulaire sous le filtrage par date permet de définir le modèle qui sera utilisé pour cet apprenant.
+![personalise](https://user-images.githubusercontent.com/26385729/55399370-3fa1fe80-554b-11e9-9a67-5633f93a4bb7.png)
+
