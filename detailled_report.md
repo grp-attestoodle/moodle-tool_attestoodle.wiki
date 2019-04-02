@@ -15,4 +15,4 @@ Le formulaire sous le filtrage par date permet de définir le modèle qui sera u
 
 IL est nécessaire de cocher "Edition personnalisé" pour ensuite choisir le modèle d'attestation désiré.  
 
-**Remarque** : il est aussi possible d'exclure l'apprenant des génération d'attestation en lots, en cochant "Exclure", il sera toujours possible de générer les attestations de cet apprenant en cliquant sur le lien "Générer une nouvelle attestation" de cette page.
+**Remarque** : il est aussi possible d'exclure l'apprenant des générations d'attestation en lot, en cochant "Exclure".  Il sera toujours possible de générer les attestations de cet apprenant en cliquant sur le lien "Générer une nouvelle attestation" de cette page.
