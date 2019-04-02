@@ -57,5 +57,5 @@ _NB : Les regroupements niveau 1 et 2 ne peuvent pas être identiques._
 
 Un encart comme ci-dessus affichera les éventuels jalons qui sont supprimés au niveau des cours.  
 Vous ne pouvez que supprimer les jalons en erreurs, ce qui remet à jour le temps total de la formation.  
-**Remarque**
+**Remarque**  
 Recréer les activités avec le même nom ne règle pas le problème, car ce ne sera jamais les mêmes activités. 
