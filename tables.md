@@ -39,7 +39,7 @@ moduleid = course_modules.id
 trainingid  = tool_attestoodle_training.id  
 timemodified = date de la dernière modification du jalon, cette date permet la comparaison entre l'évolution des cours et celle des jalons.  
 course = course.id, accélère l'obtention de la liste des cours constituant une formation.  
-name = nom de l'activité désigné en temps que jalon, cela permet de nommer les activités jalons supprimées  
+name = nom de l'activité jalon, cela permet de nommer les activités jalons supprimées  
 
 ### tool_attestoodle_launch_log
 
@@ -62,7 +62,8 @@ operatorid  =  user.id L'Utilisateur qui à réalisé la demande de génération
 |---------|-------------|--------------|------------|-----------|---------|
 | int(10) | varchar(11) | varchar(255) | int(10)    | int(10)   | int(10) |
 
-Ensemble des certificats générés, à  1 lancement individuel  on obtient 1 certificat, en collectif nous avons plusieurs certificats par lancement.
+Ensemble des certificats générés.  
+Pour 1 lancement individuel  on obtient 1 certificat, en collectif nous avons plusieurs certificats par lancement.
 
 id = Identifiant technique des enregistrements.  
 status = une valeur parmi {'NEW', 'OVERWRITTEN ','ERROR'} selon que le fichier soit nouveau, écrasé ou en erreur.  
@@ -109,8 +110,8 @@ L'association modèle-formation. Un modèle peut être associé à plusieurs for
 id = Identifiant technique d'une relation  
 trainingid = identifiant de la formation  
 templateid = identifiant du modèle  
-grpcriteria1 = critère de regroupement des jalons validés (1er niveau)
-grpcriteria1 = critère de regroupement des jalons validés (2ieme niveau, nullable)
+grpcriteria1 = critère de regroupement des jalons validés (1er niveau)  
+grpcriteria1 = critère de regroupement des jalons validés (2ieme niveau, nullable) 
 
 ### tool_attestoodle_tpl_detail
 
@@ -137,7 +138,27 @@ id = Identifiant technique des enregistrements.
 trainingid = identifiant de la formation.  
 fileinfo : informations du fichier à générer.  
 pdfinfo : informations destinés à la génération du pdf représentant l'attestation.  
-learnerid:identifiant de l'étudiant.  
+learnerid : identifiant de l'étudiant.  
+
+### tool_attestoodle_user_style
+
+|  id     | userid | trainingid | templateid  | grpcriteria1 | grpcriteria2 | enablecertificate | withdateformat |
+|---------|--------|------------|-------------|--------------|--------------|-------------------|----------------|
+| int(10) | int(10)|   int(10)  | int(10)     | varchar(35)  | varchar(35)  |         int(1)    |  char(127)     |
+
+L'association modèle-apprenant. Cela correspond à la personnalisation d'un modèle pour un apprenant.
+
+id = Identifiant technique d'une relation  
+userid= user.id identifiant de l'apprenant pour lequel un modèle personnaliser est requis  
+trainingid = identifiant de la formation  
+templateid = identifiant du modèle  
+grpcriteria1 = critère de regroupement des jalons validés (1er niveau)  
+grpcriteria1 = critère de regroupement des jalons validés (2ieme niveau, nullable)  
+enablecertificate =   
+withdateformat  =  
+
+
+
 
 ## Schéma
 
