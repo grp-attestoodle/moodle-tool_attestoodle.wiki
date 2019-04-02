@@ -15,6 +15,9 @@
 [Qualités des développements](qualite_developpement)<br/>
  *Critères de qualité respectés lors du développement*
 
+[Plugin et R.G.P.D.](api_privacy)<br/>
+ *Règlement général sur la protection des données*
+
 [Processus de développement](processus_developpement)<br/>
  *Organisation et règles du projet autour du travail de développement, pour ce plugin*
 
