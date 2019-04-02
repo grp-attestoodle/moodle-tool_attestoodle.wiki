@@ -154,10 +154,8 @@ trainingid = identifiant de la formation
 templateid = identifiant du modèle  
 grpcriteria1 = critère de regroupement des jalons validés (1er niveau)  
 grpcriteria1 = critère de regroupement des jalons validés (2ieme niveau, nullable)  
-enablecertificate =   
-withdateformat  =  
-
-
+enablecertificate = vaut 0 si l'apprenant est exclu de la génération d'attestation par lot.  
+withdateformat  = La chaine de format à appliquer à la date d'achèvement de l'activité.  
 
 
 ## Schéma
