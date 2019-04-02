@@ -36,16 +36,16 @@ Ensemble des formations des jalons.
 id = Identifiant technique d'un jalon  
 creditedtime = temps crédité (en minute) lors du passage du jalon  
 moduleid = course_modules.id 
-trainingid  = tool_attestoodle_training.id
-timemodified = date de la dernière modification du jalon, cette date permet la comparaison entre l'évolution des cours et celle des jalons 
-course = course.id, accélère l'obtention de la liste des cours constituant une formation
+trainingid  = tool_attestoodle_training.id 
+timemodified = date de la dernière modification du jalon, cette date permet la comparaison entre l'évolution des cours et celle des jalons. 
+course = course.id, accélère l'obtention de la liste des cours constituant une formation. 
 name = nom de l'activité désigné en temps que jalon, cela permet de nommer les activités jalons supprimées  
 
 ### tool_attestoodle_launch_log
 
-|  id     | timegenerated | begindate | enddate | comment | comment |
-|---------|---------------|-----------|---------|---------|---------|
-| int(10) | int(10)       | int(10)   | int(10) | text    | int(10) |
+|  id     | timegenerated | begindate | enddate | comment | operatorid |
+|---------|---------------|-----------|---------|---------|------------|
+| int(10) | int(10)       | int(10)   | int(10) | text    |  int(10)   |
 
 Ensemble des demandes de génération de certificat, stock les générations individuelles et collectives.
 
