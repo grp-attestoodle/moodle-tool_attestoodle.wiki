@@ -55,5 +55,5 @@ _NB : Les regroupements niveau 1 et 2 ne peuvent pas être identiques._
 
 ![control1](https://user-images.githubusercontent.com/26385729/55399858-8d6b3680-554c-11e9-911a-72288acd332d.png)
 
-Un encart comme ci-dessus affichera les éventuels jalons qui ont étés supprimé au niveau du cours. Les cours et les activités qui définissaient les jalons en erreurs, sont rappelés.  
+Un encart comme ci-dessus affichera les éventuels jalons qui sont supprimés au niveau des cours.  
 Vous ne pouvez que supprimer les jalons en erreurs, ce qui remet à jour le temps total de la formation.
