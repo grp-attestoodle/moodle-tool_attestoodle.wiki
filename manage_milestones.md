@@ -17,3 +17,5 @@ Une fois le formulaire validé, un récapitulatif des jalons ajoutés/modifiés/
 ![11_confirm_jalons](https://user-images.githubusercontent.com/31622244/52851959-a728f980-3117-11e9-9679-b91a0512b45a.png)
 
 Une fois les jalons enregistrés, les stagiaires peuvent commencer à suivre les cours sur la plateforme pour [valider les jalons](validate_milestone). 
+
+Il est possible de supprimer un jalon en affectant une valeur de 0 au temps crédité.
