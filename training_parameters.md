@@ -50,3 +50,10 @@ _NB : Les regroupements niveau 1 et 2 ne peuvent pas être identiques._
 - Regroupement niveau 2 = Activité
 
 ![19_regroupement_cours_activites](https://user-images.githubusercontent.com/31622244/54039637-bd305400-41c3-11e9-8169-25cb532035b6.png)
+
+## Contrôle de l'évolution des cours  
+
+![control1](https://user-images.githubusercontent.com/26385729/55399858-8d6b3680-554c-11e9-911a-72288acd332d.png)
+
+Un encart comme ci-dessus affichera les éventuels jalons qui ont étés supprimé au niveau du cours. Les cours et les activités qui définissaient les jalons en erreurs, sont rappelés.  
+Vous ne pouvez que supprimer les jalons en erreurs, ce qui remet à jour le temps total de la formation.
