@@ -1,6 +1,6 @@
 ### Les tables <p align="right"><a href="./developpeur"> Retour </a></p>
 
-Le plugin nécessite 10 tables
+Le plugin nécessite 11 tables
 * [tool_attestoodle_training](#tool_attestoodle_training)
 * [tool_attestoodle_milestone](#tool_attestoodle_milestone)
 * [tool_attestoodle_launch_log](#tool_attestoodle_launch_log)
@@ -11,6 +11,7 @@ Le plugin nécessite 10 tables
 * [tool_attestoodle_tpl_detail](#tool_attestoodle_tpl_detail)
 * [tool_attestoodle_tmp](#tool_attestoodle_tmp)
 * [tool_attestoodle_user_style](#tool_attestoodle_user_style)
+* [tool_attestoodle_learner](#tool_attestoodle_learner)
 
 [Schéma](#Schéma)
 
@@ -171,6 +172,23 @@ grpcriteria1 = critère de regroupement des jalons validés (1er niveau)
 grpcriteria1 = critère de regroupement des jalons validés (2ieme niveau, nullable)  
 enablecertificate = vaut 0 si l'apprenant est exclu de la génération d'attestation par lot.  
 withdateformat  = La chaine de format à appliquer à la date d'achèvement de l'activité.  
+
+
+### tool_attestoodle_learner
+
+|  id     | userid  | trainingid | categoryid | selected | predelete | resultcriteria |
+|---------|---------|------------|------------|----------|-----------|----------------|
+| int(10) | int(10) | int(10)    |  int(10)   |   int(1) | int(1)    | char(127)      |
+
+L'association apprenant-formation.
+
+id = Identifiant technique d'une relation  
+userid = user.id identifiant de l'apprenant associé à la formation  
+trainingid = identifiant de la formation  
+categoryid = identifiant de la catégorie porteuse de la formation, cette information permet la comparaison entre les apprenant de différentes formations  
+selected = booleen désignant une sélection sur un apprenant (en vue de le conserver ou de l'exclure)  
+predelete = booleen désignant un apprenant qui est sur le point d'être exclu de la formation  
+resultcriteria = libellé variable portant le résultat d'un filtre passé sur les apprenants de la formation
 
 
 ## Schéma
