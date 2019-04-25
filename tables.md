@@ -16,15 +16,29 @@ Le plugin nécessite 10 tables
 
 ### tool_attestoodle_training
 
-|  id     |     name    | categoryid |
-|---------|-------------|------------|
-| int(10) | varchar(255)| int(10)    |
+|  id     |     name    | categoryid | startdate | enddate | checklearner | duration | nbautolaunch | nextlaunch |
+|---------|-------------|------------|-----------|---------|--------------|----------|--------------|------------|
+| int(10) | varchar(255)| int(10)    | int(10)   | int(10) | int(10)      | int(10)  | int(4)       | int(10)    |
 
-Ensemble des formations Attestoodle.
+Ensemble des formations Attestoodle.  
 
 id = Identifiant technique d'une formation  
 name = Nom de la formation, correspond par défaut au nom de la catégorie  
-categoryid = course_categories.id
+categoryid = course_categories.id  
+startdate = date de début de la formation  
+enddate = date de fin de la formation  
+checklearner = dernière date à laquelle on a vérifié la présence de nouveaux apprenants  
+duration = durée de la formation en minute  
+nbautolaunch = nombre de génération d'attestation automatique demandé  
+nextlaunch = date à laquelle doit être réalisée la prochaine génération automatique d'attestation, cette date est calculée automatiquement lors de la saisie de nbautolaunch puis suite à chaque génération.
+
+Contraintes : 
+  
+* Le nom d'une formation doit être unique.
+* la date de début (startdate) doit être renseignée
+* Si la date de fin est renseignée elle doit être supérieur à la date de début
+* Le nombre de génération désiré ne peut être renseigné que si la date de fin existe
+
 
 ### tool_attestoodle_milestone
 
