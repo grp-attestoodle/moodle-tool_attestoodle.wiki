@@ -22,3 +22,6 @@ La suite des développements fut réalisé sur un mode fonctionnelle, sans intro
  * Suppression de tous les chargements complet de table en mémoire (version du 07 février 2019)
 
 Vous pouvez télécharger le diagramme de classe au format DIA zippé [ici](https://github.com/grp-attestoodle/moodle-tool_attestoodle/files/2844487/attest_classes_complet.zip)
+
+#### Modifications du 25/04/2019  
+Suite à la mise en place du concept de formation, les apprenants sont désormais en agrégation avec les formations. Cette agrégation remplace celle avec les cours 
