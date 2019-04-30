@@ -25,3 +25,4 @@ Vous pouvez télécharger le diagramme de classe au format DIA zippé [ici](http
 
 #### Modifications du 25/04/2019  
 Suite à la mise en place du concept de formation, les apprenants sont désormais en agrégation avec les formations. Cette agrégation remplace celle avec les cours 
+![attestoodle_classes](https://user-images.githubusercontent.com/26385729/56945605-03e95d00-6b28-11e9-9bc8-acff6c17b0ba.png)
