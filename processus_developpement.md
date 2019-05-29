@@ -106,6 +106,7 @@ où
 
 Cette procédure s'inspire des usages Moodle. Pour plus de détails, voir : 
 * https://docs.moodle.org/dev/Moodle_versions
+* https://docs.moodle.org/dev/Upgrade_API (explique le fonctionnent de l'API upgrade de Moodle)
 
 La phrase suivante est importante : "_YYYYMMDD is the date of the branching point. If on master, a branch has not happened, so it should be set to the current date. Otherwise it should not be changed (left as it was)_"
 
