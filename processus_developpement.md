@@ -1,65 +1,159 @@
 <p align="right"><a href="./developpeur"> Retour </a></p>
 
+**Sommaire :**
+* [Introduction](#introduction)
+* [Processus de développement](#processus-de-d%C3%A9veloppement)
+* [Concepts et règles](#concepts-et-r%C3%A8gles)
+  * [Les types de développement](#les-types-de-d%C3%A9veloppement)
+  * [Les issues](#les-issues)
+  * [Les branches](#les-branches)
+  * [Release, version et commit](#release-version-et-commit)
+  * [Les Pull requests](#les-pull-requests)
+  * [Etiquetage des fusions sur _master_](#etiquetage-des-fusions-sur-master)
+
+## Introduction
+Pour satisfaire aux exigences de qualité du code, l'utilisation de **Git** s'est imposée.
+
+Les objectifs sont les suivants : 
+* tracabilité rigoureuse (au sens qualité du terme) des développements ;
+* maitrise des contributions des différents acteurs, prévention notamment 
+  * des conflits dans le code en cas de modification croisée ;
+  * des regressions ;
+* isolation des versions mises en production, de celles en cours de développement
+* documentation détaillée de l'historique du projet (d'où le nécessaire soin à accorder à la lisibilité des commits et à leur bon découpage)
+* ...
+
 ## Processus de développement
-L'utilisation de **git** s'est imposée dans un soucis de suivi rigoureux du code source et de son _versionning_. Afin de permettre une lisibilité la plus claire possible de l'avancée des développements et de pouvoir gérer les éventuelles régressions, le suivi strict du présent processus de développement est requis. 
+La chronologie des opérations est décrite dans le diagramme ci-dessous. Il décrit la succession des opérations à effectuer quand un nouveau travail de développement sur le plugin est initié.
 
-_NB : ce processus est sujet à être modifié à l'avenir_
+Pour avoir des détails sur chacune des opérations, se reporter aux chapitres dédiés dans cette page.
 
-### 1. Les issues
-Aucun développement ne doit être initialisé sans qu'il ne réfère à une _issue_ GitHub. Il est possible de commencer un développement à partir d'une issue existante ou bien d'en saisir une nouvelle si celle-ci est absente de la liste. Ont été définis 3 types de développements possibles, chacun pouvant être labellisé en fonction de son importance :
-- Les nouvelles fonctionnalités (label _enhancement_)
-- Les corrections de bugs (labels _blocking bug_, _bug_, _minor bug_)
-- Les améliorations de performance (label _performance_)
 
-Un quatrième type de développement existe, labellisé _warning_ : il concerne les problèmes d'ordre qualitatif pour le code sans qu'ils n'empêchent le produit de fonctionner. C'est le cas par exemple des _VIOLATION_ et _WARNING_ retournées par Travis-CI, ou bien les _ERROR STACK_ remontées directement par Moodle (notamment lorsque le paramètre "Messages de débogage" dans l'_Administration du site_ est définit à "Développeur"). 
+## Concepts et règles
 
-### 2. Les branches
-Quelque soit le type des nouveaux développements, ceux-ci doivent être fait sur une nouvelle branche **git** créée à partir de la branche **develop**. Cette nouvelle branche doit respectée le nommage suivant :
-`issue_[n° issue]_[type de développement]`
-où [_type de développement_] aura la correspondance suivante :
+### Les types de développement
+Il existe différent types de tache de développement, que nous nommerons ainsi : 
 * **feature** pour les nouvelles fonctionnalités
-* **bugfix** pour les corrections de bugs
+* **hotfix** pour la correction de bugs impactant, présents dans la branche master
+* **bugfix** pour les corrections des autres bugs
 * **perf** pour les améliorations de performances
 * **warning** pour les warnings. A noté que, pour ce dernier point, il n'est pas indispensable de créer une nouvelle branche : ces corrections peuvent être intégrées lors d'autres développement mais devront, dans ce cas, faire l'objet d'un **commit spécifique mensionnant l'issue concernée**. 
 
-> **Attention !** 
-> 
-> Le fichier **version.php** contient notamment deux informations importantes : le numéro de version et le numéro de release. Dans un soucis de constance ces informations ne doivent pas être modifiées lors des développements, ceci étant fait par l'équipe technique (voir **5. Merge dans master**)
+### Les issues
+Ce concept géré par github permet l'expression d'un besoin de développement.
 
+#### Ouverture d'une issue
+Les issues sont créées soit par un utilisateur qui constate un problème ou exprime une demande, doit directement par un développeur en préalable à l'ouverture d'un nouveau chantier. **Aucun développement ne doit être initialisé sans qu'il ne réfère à une _issue_**.  
 
-### 3. Les Pull requests
-Une fois les nouveaux développements convenablement testés et jugés terminés, une **pull request** peut être initiée (voir https://help.github.com/articles/creating-a-pull-request/) vers la branche **develop**. 
+Une issue peut être etiquetée pour en préciser l'importance en fonction du type de développement. Plusieurs labels ont ainsi été définis pour ce projet :
+- label _**enhancement**_ pour une demande de nouvelle fonctionnalités
+- labels _**blocking bug**_, _**bug**_, _**minor bug**_ pour une correction de bug
+- label **_performance_** pour une demande d'amélioration de performance
+- label **_warning_** pour les problèmes d'ordre qualitatif pour le code sans qu'ils n'empêchent le produit de fonctionner. C'est le cas par exemple des _VIOLATION_ et _WARNING_ retournées par Travis-CI, ou bien les _ERROR STACK_ remontées directement par Moodle (notamment lorsque le paramètre "Messages de débogage" dans l'_Administration du site_ est définit à "Développeur").
 
-L'équipe technique vérifiera alors la bonne mise en oeuvre de la solution technique. Si nécessaire, des échanges pourront se faire dans les _commentaires_ de la pull request afin d'apporter des éclaircissements ou appliquer des correctifs éventuels dans de nouveaux commits. 
+#### Fermeture d'une issue
 
-Ces étapes terminées, la pull request pourra être acceptée. 
+Celle-ci intervient en toute fin du processus de développement décrit dans cette page. 
 
-Pour une documentation plus globale sur les *pull request* : https://help.github.com/categories/collaborating-with-issues-and-pull-requests/
+Les issues seront closes en indiquant en commentaire la branche destinatrice de la pull request (principalement _develop_) et le commit concerné sous la forme suivante :
 
-### 4. Fermeture de l'issue
-Après acceptation de la pull request, l'_issue_ incriminée sera close par l'équipe technique en indiquant en commentaire la branche destinatrice de la pull request (en principe **develop**) et le commit concerné sous la forme suivante :
+Corrigé sur [nom de la branche] (commit [identifiant de commit])
 
-`Corrigé sur [nom de la branche] (commit [identifiant de commit])`
+### Les branches
+Quelque soit le type des nouveaux développements, ceux-ci doivent être fait sur une nouvelle branche **Git** de "travail" créée pour l'occasion. 
 
-### 5. Merge dans master
-Périodiquement, l'équipe technique mettra à jour, directement sur la branche _develop_, le _numéro de release_ et le _numéro de version_ contenus dans le fichier **version.php**. Un merge de cette branche vers la branche **master**
-pourra alors être fait, suivi d'un **tag** sur le commit dudit merge. Ce tag aura le même numéro que le numéro de release nouvellement mis à jour. 
+Cette nouvelle branche doit respecter le nommage suivant :
+`issue_[n° issue]_[type de développement]`
+où [_type de développement_] correspond à un des noms définis dans le chapitre concerné
 
-Pour information, le numéro de release est définit comme suit :
+### Release, version et commit
+Tous ces termes sont complémentaires.
+
+* _commit_ est une chaîne hashée automatiquement générée par Git, qu'il utilise pour identifier chacun des états du code source. C'est le versionning le plus fin. Exemple de n° de commit : _e075977_ (_e075977339c6016e86b5adc950a104367b05dfc1_ dans sa version longue)
+* _version_ est un nombre que Moodle utilise pour identifier chaque version du code source. Plusieurs commits peuvent se partager un même numéro de _version_. Exemple de version : _2019043001_
+* _release_ est un numéro composite, destiné à être compréhensible par le plus grand nombre. Exemple de numéro de release : _v1.4.3_
+
+Note : _version_ et _release_ sont gérés manuellement et se trouvent dans le fichier `version.php` à la racine du plugin.
+
+#### Changement de commit
+Fait automatiquement par Git, à chaque exécution de la commande `git commit...`.
+
+Il est recommandé de faire des commits très régulièrement, pour avoir un suivi plus fin de l'historique, mais aussi avoir une meilleure lisibilité des changements effectués 
+(éviter que les changements importants ne soient noyés dans des modifications mineures). Il faut éviter de grouper dans le même commit des modifications qui ont des objectifs différents, 
+par exemple si un nettoyage du code intervient à l'occasion d'une modification et après une réorganisation de celui-ci, on essaiera de dissocier dans 3 commits distincts, le nettoyage, la restructuration et la modification.
+
+#### Changement de release
+Un nouveau numéro de release sera généré à chaque fois qu'un des événements décrits ci-dessous se produit.
+
+Le numéro de release est définit comme suit, avec un prefixe "**_v_**" :
 
 `vX.Y.Z`
 
 où 
 
-* **X** sera incrémenté lors de mise à jour majeures (changement de paradigme)
-* **Y** sera incrémenté lors de l'implémentation de nouvelles fonctionnalités
-* **Z** sera incrémenté lors de corrections de bugs
+* **_X_** sera incrémenté lors de mise à jour majeures (changement de paradigme)
+* **_Y_** sera incrémenté lors de l'implémentation de nouvelles fonctionnalités
+* **_Z_** sera incrémenté lors de corrections de bugs
 
+#### Changement de version
 
+Cette procédure s'inspire des usages Moodle. Pour plus de détails, voir : 
+* https://docs.moodle.org/dev/Moodle_versions
 
+La phrase suivante est importante : "_YYYYMMDD is the date of the branching point. If on master, a branch has not happened, so it should be set to the current date. Otherwise it should not be changed (left as it was)_"
 
+"_branching point_" doit être compris comme toutes opérations :
+* à la création de la nouvelle branche de travail (au début du travail)
+* lors d'une fusion dans une branche stable (à la fin du travail)
 
+Le numéro de version est constitué de plusieurs champs accolés : 
+"_YYYYMMDDXX_", avec
+* "_YYYYMMDD_" la date (Année sur 4 digits, mois sur 2, jour sur 2) du "_branching point_" 
+* "_XX_" un numéro incrémental initialisé à "_00_" pour la première version du jour, ou _XX_ + 1 si une version existe déjà dans la branche avec la date courante.
 
+Par exemple : 
+- le 1er mai 2019 Léon fusionne dans la branche "_develop_" sa branche de travail, avant de le faire il créer un dernier commit de mise à jour de `version.php` (et d'`upgrade.php` si besoin) contenant `version=2019050100`
+- quelques minutes après, Edmont fusionne une autre branche de travail dans "_develop_", lui aussi créer un dernier commit, avec `version=2019050101`
+- 2 heures après, Léon fait une nouvelle fusion de sa branche dans "_develop_", cette fois avec `version=2019050102`
+- ...etc
 
+Un nouveau numéro de version sera donc généré : 
+* dans le 1er commit à la création d'une branche de travail
+* dans le dernier commit juste avant la fusion d'une branche de travail dans "_develop_"
+* dans le dernier commit juste avant une fusion vers "_master_"
+* dans chaque commit qui inclut un changement de la structure d'au moins une table du plugin en base (Ajout/suppression de table, ajout/modification/suppression de champs). Rappel : Toutes les tables concernées sont préfixées `mdl_tool_attestoodle_`
+
+Dans ce dernier cas, ne pas oublier de faire un chercher/remplacer de l'ancien numéro de version dans upgrade.php, par le nouveau. 
+En effet, pour éviter des problèmes (voir issue #89), le numéro de version doit toujours être en cohérence dans les fichiers suivants : 
+* `version.php`
+* `db/upgrade.php` 
+
+### Les Pull requests
+Le concept de "pull request" est une fonctionnalité apporté par github pour faire exister une étape de validation avec de fusionner des branches.
+
+Pour une documentation plus globale sur les *pull request* : https://help.github.com/categories/collaborating-with-issues-and-pull-requests/
+
+Avec notre organisation, il existe 3 scénarios de fusion possibles avec des conditions différentes :
+* d'une branche de travail vers **_develop_** quand le développeur estime avoir fini son développement en cours ;
+* de **_develop_** vers **_master_** pour publier un ensemble de changements, après qu'ils aient été testés par un tiers, de préférence dans d'autres conditions.
+* d'une branche de travail vers **_master_** pour publier rapidement un "hotfix" quand le développeur a un niveau de confiance suffisant sur sa correction (évidemment ce scénario devrait être aussi rare que possible)
+
+Une fois les conditions satisfaites, une **pull request** peut donc être initiée (voir https://help.github.com/articles/creating-a-pull-request/) vers la branche de destination. 
+
+Si nécessaire, des échanges pourront se faire dans les _commentaires_ de la pull request afin d'apporter des éclaircissements ou appliquer des correctifs éventuels dans de nouveaux commits. 
+
+Systématiquement, avant de valider cette pull request, un dernier commit de mise à jour de version sera inséré, pour :
+* Mettre à jour le numéro de `version` dans `version.php` ;
+* Contrôler, voire corriger, le nom de `release`, afin d'assurer une cohérence de nommage avec les règles présentées ici et en considérant les autres releases déjà existantes.
+
+Ces étapes terminées, la pull request pourra être acceptée, par le développeur lui-même s'il s'agit d'une fusion vers _develop_ ou d'un hotfix, par un tiers de l'équipe technique pour une fusion vers _master_.
+
+### Etiquetage des fusions sur _master_
+
+Les commits de fusion dans la branche officielle _master_ devront faire l'objet d'un étiquetage avec le numéro de release, pour une meilleure lisibilité de l'historique principal.
+
+Ce tag aura comme nom que le numéro de release tel qu'il existe dans le fichier `version.php`. 
+
+Exemple : un développement est fait. `version.php` contient la nouvelle release '_v1.4.1_', le dernier commit de ce développement porte le numéro _e05ab2_. Il fait l'objet d'une pull request. Elle est est acceptée, ce qui produit un nouveau commit de fusion dans la branche _master_, le commit _123456_. L'équipe technique exécute alors l'instruction Git `git tag v1.4.1 -m "release v1.4.1 introduisant ..." 123456`
 
 [Top](#)
