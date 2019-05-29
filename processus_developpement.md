@@ -24,10 +24,17 @@ Les objectifs sont les suivants :
 * ...
 
 ## Processus de développement
-La chronologie des opérations est décrite dans le diagramme ci-dessous. Il décrit la succession des opérations à effectuer quand un nouveau travail de développement sur le plugin est initié.
+La chronologie des opérations est décrite dans le diagramme ci-dessous. Il décrit la succession des opérations à effectuer quand un nouveau travail de développement sur le plugin est initié. Chaque travail de développement étant considéré comme étant le traitement d'une issue.
 
 Pour avoir des détails sur chacune des opérations, se reporter aux chapitres dédiés dans cette page.
 
+![Sélection_371](https://user-images.githubusercontent.com/25685520/58569703-ed254b80-8236-11e9-9e1e-a0fb5a80a183.png)
+
+Un processus complémentaire est aussi défini pour gérer la publication de nouvelles version dans la branche officielle _master_ : 
+
+![Sélection_373](https://user-images.githubusercontent.com/25685520/58569938-59a04a80-8237-11e9-89ce-2b7ef2a72f91.png)
+
+_(source de ces 2 diagrammes ouvrables avec [UMLet](http://umlet.com/) : [attestoodle_processus_developpement.uxf.zip](https://github.com/grp-attestoodle/moodle-tool_attestoodle/files/3233212/attestoodle_processus_developpement.uxf.zip))_
 
 ## Concepts et règles
 
