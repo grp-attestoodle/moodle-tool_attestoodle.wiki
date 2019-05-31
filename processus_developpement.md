@@ -132,10 +132,17 @@ Un nouveau numéro de version sera donc généré :
 * dans le dernier commit juste avant une fusion vers "_master_"
 * dans chaque commit qui inclut un changement de la structure d'au moins une table du plugin en base (Ajout/suppression de table, ajout/modification/suppression de champs). Rappel : Toutes les tables concernées sont préfixées `mdl_tool_attestoodle_`
 
-Dans ce dernier cas, ne pas oublier de faire un chercher/remplacer de l'ancien numéro de version dans upgrade.php, par le nouveau. 
+A chaque changement de numéro de version, ne pas oublier de faire un chercher/remplacer de l'ancien numéro de version dans `db/upgrade.php`, par le nouveau. Plus globalement, il faut **chercher toutes les modifications de `db/upgrade.php` introduites par cette branche depuis sa création et remplacer le numéro de version par le nouveau, dans chacune des nouvelles conditions introduites**.
+
 En effet, pour éviter des problèmes (voir issue #89), le numéro de version doit toujours être en cohérence dans les fichiers suivants : 
 * `version.php`
 * `db/upgrade.php` 
+
+L'exemple ci-dessous montre 3 taches de développement distinctes (branche A, B et C) réalisées dans des sous-branches dédiées. Chacune des branches inclue un changement de la structure de la base de données (commit avec un fond rouge). En parallèle, un hotfix se produit sur master, avec lui-aussi un changement en base. Il permet d'illustrer l'évolution de la valeur de `$version` dans le fichier `version.php` (par exemple 'version 2019050100' sur le commit c3) et l'évolution associée des conditions dans le fichier `db/upgrade.php` (par exemple 'maj B si version < 2019050100' sur le commit c3, qui signifie qu'en cas d'upgrade vers ce commit, il faudra faire la modif en base introduite par la branche B si la version de départ est < 2019050100) : 
+
+![image](https://user-images.githubusercontent.com/25685520/58694800-2b844d00-8394-11e9-8b1a-86882f834cb2.png)
+
+Cette stratégie permet de garantir la bonne mise à jour de la structure de la base de données dans la plupart des cas d'upgrade, mais ATTENTION, pas tous. Par exemple, un upgrade de c13 vers c14 raterait la mise à jour D faite dans le commit c12 (hotfix sur master). Plus généralement, attention aux upgrades de sous-branche vers branche (s'il y a eu des modifs de BD dans la branche depuis la création de la sous-branche et si le numéro de version a été réactualisé dans la sous-branche).
 
 ### Les Pull requests
 Le concept de "pull request" est une fonctionnalité apporté par github pour faire exister une étape de validation avec de fusionner des branches.
