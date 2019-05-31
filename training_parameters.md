@@ -1,4 +1,4 @@
-# Paramètres d'une formation
+# Accès aux paramètres d'une formation
 
 > _Pour savoir comment accéder aux paramètres d'une formation, voir la page [Accéder à Attestoodle](acces_attestoodle_formation#page-catégorie-de-cours) ou la page [Liste des formations](trainings_list)._
 
@@ -9,47 +9,43 @@ Cliquer sur le bouton **Retour à la catégorie** renvoie vers la page de la _Ca
 ## Déclarer une formation
 Pour déclarer une _Catégorie de cours_ comme étant une formation Attestoodle, il suffit de cocher la case **Cette catégorie est une formation** puis de valider le formulaire en cliquant sur **Enregistrer**. De nouveaux paramètres sont alors disponibles pour la formation nouvellement créée. 
 
+_(copie d'écran à mettre à jour...)_
 ![06_confirm_declare_training](https://user-images.githubusercontent.com/31622244/54039535-7b9fa900-41c3-11e9-8a0f-5928d573383c.png)
 
 Le bouton _Retour à la catégorie_ devient **Liste des formations**, qui renvoie vers la [liste des formations Attestoodle](trainings_list).
 
-L'encart grisé en bas de page contient deux liens :
-* **Rapport global de la formation** permettant d'accéder au [rapport global](global_report)
-* **Gérer les jalons** permettant d'accéder à la [gestion des jalons](manage_milestones)
+# Configurer une formation
+Le formulaire permet de configurer 
+* des paramètres propres à la formation
+* le modèle d'attestation qui sera utilisé
+* d'accéder à la gestion des jalons de cette formation
+* d'accéder à la sélection des apprenants concernés par cette formation, mais aussi (quand ils seront spécifiés) : 
+  * aux rapports montrant leur avancement (jalons validés) dans la formation ;
+  * à la génération et à la récupération des attestations pour ces aprenants.
 
-## Nom d'une formation
+Tous ces sujets sont développés dans les chapitres suivants.
+
+## Paramètres de la formation
+### Nom d'une formation
 Par défaut, la formation porte le même nom que sa _Catégorie de cours_ correspondante. Ce nom est utilisée sur les différentes pages d'Attestoodle ainsi que sur les attestations générées. Le champ **Nom de la Formation** permet de personnaliser ce nom. Si ce champ est laissé vide, Attestoodle utilisera alors le nom de la _Catégorie de cours_.
 
-## Modèle d'attestation d'une formation
-Le champ **Modèle d'attestation** permet de sélectionner le [modèle d'attestation](template) à utiliser pour cette formation. Ce modèle doit être créé au préalable pour apparaître dans la liste déroulante. Il est cependant possible de créer un nouveau modèle en cliquant sur le bouton **Créer un nouveau modèle**. 
+### Autres caractéristiques d'une formation 
+_(à compléter...)_
 
-_NB : Après la création et l'enregistrement d'un nouveau modèle, pensez à raffraichir la page des_ Paramètres d'une formation _pour voir apparaître le nouveau modèle dans la liste déroulante._
+Hormis son nom, il est également possible de définir les informations ci-dessous, et ainsi les faire figurer sur les futures attestations de cette formation : 
+* date de début théorique de formation
+* date de fin théorique de formation
+* durée nominale du parcours de formation complet
 
-Il est également possible d'avoir un _Aperçu_ du rendu du modèle pour cette formation en cliquant sur le bouton **Aperçu**. Cet aperçu prendra alors en compte le modèle, le nom de la formation et les regroupements définis dans le formulaire. Le rendu sera également complété de données fictives pour le _tableau des activités_. 
+## Gestion du modèle
+Voir [Sélection et configuration d'un modèle](../template_selection)
 
-_NB : Pour que l'aperçu prenne en compte les informations déclarée dans le formulaire il faudra valider le formulaire en cliquant sur le bouton **Enregister**._
+## Gestion des jalons
+Cette gestion se fait au travers d'un formulaire spécifique, accessible en cliquant sur le lien dédié.
 
-## Regroupements
-Les champs **Regroupement niveau 1** (obligatoire) et **Regroupement niveau 2** (optionnel) permettent de définir le niveau de détails souhaité pour le _tableau des activités_. 
+Voir [Gestion des jalons](../manage_milestones)
 
-Le premier permet de regrouper les activités validées en fonction de leurs similitudes : **Cours** permet de regrouper les _jalons_ validés dans un même cours, autrement dit ne sera affiché que le total des jalons validés pour ce cours. Le même principe s'applique pour les **Type d'activité**. Sélectionner **activité** affichera toutes les activités sans regroupement. 
+## Gestion des aprenants
+Cette gestion se fait au travers d'un formulaire spécifique, accessible en cliquant sur le lien dédié.
 
-En définissant le _Regroupement niveau 2_ il est possible d'obtenir des détails supplémentaires pour chaque _Regroupement_ définit au _niveau 1_. Déclarer **Activité** par exemple permettra d'avoir la liste complète des activités regroupées par _Cours_ ou _Type d'activité_ (en fonction du critère définit en _Regroupement niveau 1_). 
-
-_NB : Les regroupements niveau 1 et 2 ne peuvent pas être identiques._
-
-**Exemples :**
-- Regroupement niveau 1 = Cours
-- Regroupement niveau 2 = _Non défini_
-
-![18_regroupement_cours](https://user-images.githubusercontent.com/31622244/54039613-ae49a180-41c3-11e9-8e2c-275d6d72b7a9.png)
-
-***
-
-- Regroupement niveau 1 = Cours
-- Regroupement niveau 2 = Activité
-
-![19_regroupement_cours_activites](https://user-images.githubusercontent.com/31622244/54039637-bd305400-41c3-11e9-8169-25cb532035b6.png)
-
-## Contrôle de l'évolution des cours  
-[Gestion des jalons](../manage_milestones)
+Voir [Gestion des apprenants](../manage_learners)
