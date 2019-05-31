@@ -147,7 +147,7 @@ L'exemple ci-dessous montre 3 taches de développement distinctes (branche A, B 
 Cette stratégie permet de garantir la bonne mise à jour de la structure de la base de données dans la plupart des cas d'upgrade, mais ATTENTION, pas tous. Par exemple, un upgrade de c13 vers c14 raterait la mise à jour D faite dans le commit c12 (hotfix sur master). Plus généralement, attention aux upgrades de sous-branche vers branche (s'il y a eu des modifs de BD dans la branche depuis la création de la sous-branche et si le numéro de version a été réactualisé dans la sous-branche).
 
 ### Les Pull requests
-Le concept de "pull request" est une fonctionnalité apporté par github pour faire exister une étape de validation avec de fusionner des branches.
+Le concept de "pull request" est une fonctionnalité apporté par github pour faire exister une étape de validation avant de fusionner des branches.
 
 Pour une documentation plus globale sur les *pull request* : https://help.github.com/categories/collaborating-with-issues-and-pull-requests/
 
