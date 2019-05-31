@@ -38,14 +38,14 @@ Hormis son nom, il est également possible de définir les informations ci-desso
 * durée nominale du parcours de formation complet
 
 ## Gestion du modèle
-Voir [Sélection et configuration d'un modèle](../template_selection)
+Voir [Sélection et configuration d'un modèle](template_selection)
 
 ## Gestion des jalons
 Cette gestion se fait au travers d'un formulaire spécifique, accessible en cliquant sur le lien dédié.
 
-Voir [Gestion des jalons](../manage_milestones)
+Voir [Gestion des jalons](manage_milestones)
 
 ## Gestion des aprenants
 Cette gestion se fait au travers d'un formulaire spécifique, accessible en cliquant sur le lien dédié.
 
-Voir [Gestion des apprenants](../manage_learners)
+Voir [Gestion des apprenants](manage_learners)
