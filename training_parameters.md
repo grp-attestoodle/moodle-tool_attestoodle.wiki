@@ -15,10 +15,10 @@ _(copie d'écran à mettre à jour...)_
 Le bouton _Retour à la catégorie_ devient **Liste des formations**, qui renvoie vers la [liste des formations Attestoodle](trainings_list).
 
 # Configurer une formation
-Le formulaire permet de configurer 
+Le formulaire permet, dans différentes rubriques, de configurer 
 * des paramètres propres à la formation
 * le modèle d'attestation qui sera utilisé
-* d'accéder à la gestion des jalons de cette formation
+* de définir la constitution pédagogique de la formation et d'accéder à la gestion des jalons de cette formation
 * d'accéder à la sélection des apprenants concernés par cette formation, mais aussi (quand ils seront spécifiés) : 
   * aux rapports montrant leur avancement (jalons validés) dans la formation ;
   * à la génération et à la récupération des attestations pour ces aprenants.
@@ -41,7 +41,11 @@ Hormis son nom, il est également possible de définir les informations ci-desso
 Voir [Sélection et configuration d'un modèle](template_selection)
 
 ## Gestion des jalons
-Cette gestion se fait au travers d'un formulaire spécifique, accessible en cliquant sur le lien dédié.
+Dans cette rubrique, on peut ajouter des espaces cours à la formation, donc de nouvelles activités (celles des cours concernés) pouvant être choisies comme jalons.
+
+_(ajout/suppression des cours à décrire mieux...)_
+
+La sélection et la définition des jalons se fait au travers d'un formulaire spécifique, accessible en cliquant sur le lien dédié dans cette rubrique.
 
 Voir [Gestion des jalons](manage_milestones)
 
