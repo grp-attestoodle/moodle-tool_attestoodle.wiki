@@ -32,9 +32,10 @@ Pour avoir des détails sur chacune des opérations, se reporter aux chapitres d
 
 Un processus complémentaire est aussi défini pour gérer la publication de nouvelles version dans la branche officielle _master_ : 
 
-![Sélection_373](https://user-images.githubusercontent.com/25685520/58569938-59a04a80-8237-11e9-89ce-2b7ef2a72f91.png)
+![image](https://user-images.githubusercontent.com/25685520/58718297-87b79300-83cd-11e9-8369-04f5779fa4e0.png)
 
-_(source de ces 2 diagrammes ouvrables avec [UMLet](http://umlet.com/) : [attestoodle_processus_developpement.uxf.zip](https://github.com/grp-attestoodle/moodle-tool_attestoodle/files/3233212/attestoodle_processus_developpement.uxf.zip))_
+_(source de ces 2 diagrammes ouvrables avec [UMLet](http://umlet.com/) : 
+[attestoodle_processus_developpement.uxf.zip](https://github.com/grp-attestoodle/moodle-tool_attestoodle/files/3241989/attestoodle_processus_developpement.uxf.zip))_
 
 ## Concepts et règles
 
@@ -173,5 +174,9 @@ Les commits de fusion dans la branche officielle _master_ devront faire l'objet 
 Ce tag aura comme nom que le numéro de release tel qu'il existe dans le fichier `version.php`. 
 
 Exemple : un développement est fait. `version.php` contient la nouvelle release '_v1.4.1_', le dernier commit de ce développement porte le numéro _e05ab2_. Il fait l'objet d'une pull request. Elle est est acceptée, ce qui produit un nouveau commit de fusion dans la branche _master_, le commit _123456_. L'équipe technique exécute alors l'instruction Git `git tag v1.4.1 -m "release v1.4.1 introduisant ..." 123456`
+
+### Mise à jour du wiki
+
+Le présent [wiki](https://github.com/grp-attestoodle/moodle-tool_attestoodle/wiki) documente le projet du point de vue des différents acteurs. En fonction des changements effectuées, la structuration du code (la BDD par exemple), mais aussi l'usage d'Attestoodle peuvent être modifiés. Il faut donc essayer de maintenir une cohérence entre la documentation dans le wiki et **les versions publiées dans la branche _master_**.
 
 [Top](#)
