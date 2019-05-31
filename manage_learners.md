@@ -1,7 +1,7 @@
 # Pourquoi sélectionner des apprenants
 Initialement Attestoodle considérait que tous les étudiants inscrits à au moins un des cours d'une catégorie enfant d'une catégorie déclarée formation (au sens Attestoodle) étaient des étudiants de cette formation.
 
-Dans les dernières versions (_ > à version à préciser...._), Attestoodle demande que la liste des apprenants d'une formation soit précisé. Ainsi, il est possible de prendre en compte la personnalisation de différents parcours.
+Dans les dernières versions (_> à version à préciser...._), Attestoodle demande que la liste des apprenants d'une formation soit précisé. Ainsi, il est possible de prendre en compte la personnalisation de différents parcours.
 
 # Accès au formulaire de sélection des apprenants
 A partir de la page de configuration de la formation, la rubrique 'Apprenants' permet d'accéder à un formulaire des sélection des apprenants de la formation.
