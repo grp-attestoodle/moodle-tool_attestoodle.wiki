@@ -194,6 +194,11 @@ resultcriteria = libellé variable portant le résultat d'un filtre passé sur l
 ## Schéma
 
 ![tables](https://user-images.githubusercontent.com/26385729/56949134-5b8cc600-6b32-11e9-8092-c33c35d09972.png)
+
+_Note : il manque :_ 
+* _une liaison entre la clé étrangère `tool_attestoodle_learner.userid` et `user.id`_
+* _toutes les liaisons depuis ou vers `tmp`_
+
 [Top](#Les-tables-)
 
 [retour sommaire développeur](developpeur)
