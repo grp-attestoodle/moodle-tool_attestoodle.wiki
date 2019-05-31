@@ -142,6 +142,8 @@ L'exemple ci-dessous montre 3 taches de développement distinctes (branche A, B 
 
 ![image](https://user-images.githubusercontent.com/25685520/58694800-2b844d00-8394-11e9-8b1a-86882f834cb2.png)
 
+(source [UMLet](https://umlet.com) : [attestoodle_processus_developpement_versions.uxf.zip](https://github.com/grp-attestoodle/moodle-tool_attestoodle/files/3240648/attestoodle_processus_developpement_versions.uxf.zip))
+
 Cette stratégie permet de garantir la bonne mise à jour de la structure de la base de données dans la plupart des cas d'upgrade, mais ATTENTION, pas tous. Par exemple, un upgrade de c13 vers c14 raterait la mise à jour D faite dans le commit c12 (hotfix sur master). Plus généralement, attention aux upgrades de sous-branche vers branche (s'il y a eu des modifs de BD dans la branche depuis la création de la sous-branche et si le numéro de version a été réactualisé dans la sous-branche).
 
 ### Les Pull requests
