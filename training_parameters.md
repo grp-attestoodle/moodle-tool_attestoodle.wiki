@@ -1,3 +1,13 @@
+Sommaire
+
+* [Accès aux paramètres](#accès-aux-paramètres-dune-formation)
+* [Configurer](#configurer-une-formation)
+  * [Paramètres de la formation](#paramètres-de-la-formation)
+  * [Gestion du modèle](#gestion-du-modèle)
+  * [Gestion des jalons](#gestion-des-jalons)
+  * [Gestion des apprenants](#gestion-des-aprenants)
+  * [Rapports et attestations](#rapports-et-attestations)
+
 # Accès aux paramètres d'une formation
 
 > _Pour savoir comment accéder aux paramètres d'une formation, voir la page [Accéder à Attestoodle](acces_attestoodle_formation#page-catégorie-de-cours) ou la page [Liste des formations](trainings_list)._
