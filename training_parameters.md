@@ -59,7 +59,7 @@ Dans la rubrique _Apprenants_, un bouton [Rapport global de la formation] s'affi
 
 ![image](https://user-images.githubusercontent.com/25685520/58858600-297a0100-86a8-11e9-8442-b8b570deb7f0.png)
 
-Ce bouton permet d'accéder au [Rapport global de la formation](../global_report). Ensuite depuis ce rapport, on peut accéder : 
-* au [rapport détaillé](../detailled_report) d'un étudiant
+Ce bouton permet d'accéder au [Rapport global de la formation](global_report). Ensuite depuis ce rapport, on peut accéder : 
+* au [rapport détaillé](detailled_report) d'un étudiant
 * générer des attestations en masse
 * télécharger les attestations déjà générées
