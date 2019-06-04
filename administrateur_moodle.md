@@ -4,7 +4,7 @@
 
 ## Mise à jour
 
-* [Mise à jour](mise_a_jour) du plugin
+* [Mise à jour](plugin_update) du plugin
 
 ## Configuration
 
