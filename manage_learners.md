@@ -6,11 +6,13 @@ Dans les dernières versions (_> à version à préciser...._), Attestoodle dema
 # Accès au formulaire de sélection des apprenants
 A partir de la page de configuration de la formation, la rubrique 'Apprenants' permet d'accéder à un formulaire des sélection des apprenants de la formation.
 
+**/!\ ATTENTION 1 !** Avec la version actuelle (v1.4.4), Cette rubrique ne s'affiche que si des jalons ont déjà été définies pour la formation.
+
 ![image](https://user-images.githubusercontent.com/25685520/58856696-a2c32500-86a3-11e9-8540-582c8ca5395e.png)
 
 Cette selection permet d'associer la formation concernée aux étudiants sélectionnés. Ainsi le calcul des rapports et la génération des attestations pour les apprenants concernés se fera en considérant la configuration de la présente formation. 
 
-**/!\ ATTENTION !** Avec la version actuelle (v1.4.4), aucune mention n'indique directement dans la page de configuration de la formation, si des apprenants sont ou non déjà associés à la formation. Pour le savoir, il faut regarder si le bouton permettant d'accéder au rapport global est affiché (il l'est si des apprenants ont déjà été sélectionnés) ou bien aller dans le formulaire décrit ici pour avoir le détail.
+**/!\ ATTENTION 2 !** Avec la version actuelle (v1.4.4), aucune mention n'indique directement dans la page de configuration de la formation, si des apprenants sont ou non déjà associés à la formation. Pour le savoir, il faut regarder si le bouton permettant d'accéder au rapport global est affiché (il l'est si des apprenants ont déjà été sélectionnés) ou bien aller dans le formulaire décrit ici pour avoir le détail.
 
 # Sélection des apprenants
 Dès qu'au moins un apprenant est sélectionné dans la liste (via la case à cocher sur sa ligne), 2 nouveaux boutons apparaissent : 
