@@ -53,3 +53,13 @@ Voir [Gestion des jalons](manage_milestones)
 Cette gestion se fait au travers d'un formulaire spécifique, accessible en cliquant sur le lien dédié.
 
 Voir [Gestion des apprenants](manage_learners)
+
+## Rapports et attestations
+Dans la rubrique _Apprenants_, un bouton [Rapport global de la formation] s'affiche **DES QU'AU MOINS UN ETUDIANT EST SELECTIONNE**.
+
+![image](https://user-images.githubusercontent.com/25685520/58858600-297a0100-86a8-11e9-8442-b8b570deb7f0.png)
+
+Ce bouton permet d'accéder au [Rapport global de la formation](../global_report). Ensuite depuis ce rapport, on peut accéder : 
+* au [rapport détaillé](../detailled_report) d'un étudiant
+* générer des attestations en masse
+* télécharger les attestations déjà générées
