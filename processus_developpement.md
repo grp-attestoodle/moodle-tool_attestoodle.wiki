@@ -169,7 +169,7 @@ Ces étapes terminées, la pull request pourra être acceptée, par le développ
 
 ### Etiquetage des fusions sur _master_
 
-Les commits de fusion dans la branche officielle _master_ devront faire l'objet d'un étiquetage avec le numéro de release, pour une meilleure lisibilité de l'historique principal.
+Les commits de fusion dans la branche officielle _master_ devront faire l'objet d'un étiquetage avec le numéro de release, pour une meilleure lisibilité de l'historique principal dans Git.
 
 Ce tag aura comme nom que le numéro de release tel qu'il existe dans le fichier `version.php`. 
 
