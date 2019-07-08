@@ -10,9 +10,9 @@ Pour nous aider au respect des règles de style de code nous utiliserons le plug
 
 |  Modules Travis  moodle-plugin-ci | Résultat              |
 |-----------------------------------|-----------------------|
-| phplint                           | 46 files. No syntax error found |
-| phpcpd                            | 0.00% duplicated lines out of 10803 total lines of code. |
-| phpmd  | FOUND 0 ERRORS AND 26 VIOLATIONS |
+| phplint                           | 47 files. No syntax error found |
+| phpcpd                            | 0.00% duplicated lines out of 11153 total lines of code. |
+| phpmd  | FOUND 0 ERRORS AND 32 VIOLATIONS |
 | codechecker | (OK) exited with 0.  |
 | validate | (OK) exited with 0.  |
 | savepoints | (OK) exited with 0.  |
@@ -28,6 +28,7 @@ Les tests phpunit et behat sont en cours de développements.
 Suite à la soumission à Moodle.org, le plugin est accepté par Moodle : 
  * version 0.8 du mardi 22 janvier 2019  
  * version 1.3.1 du lundi 1 avril 2019
+ * version 1.7.0 du lundi 8 Juillet 2019
 
 Le code est correctement documenté, vous pouvez utiliser 'phpxref' sur les sources pour exploiter la phpdoc.
 
