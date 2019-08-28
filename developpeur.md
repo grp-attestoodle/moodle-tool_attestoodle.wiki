@@ -6,6 +6,9 @@
 [Diagramme de classe](diagramme_classes)<br/> 
  *Diagramme UML des classes et historique du projet*
 
+[Diagrammes de séquence](diagrammes_séquences)<br/> 
+ *Détail des traitements et diagrammes de séquence*
+
 [Les tables du plugins et schéma](tables)<br/>
  *Présentation détaillé des tables du plugin et schéma*
 
