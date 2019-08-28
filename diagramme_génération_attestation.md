@@ -1,10 +1,11 @@
-# La génération des attestions d'une formation
+## La génération des attestions d'une formation<p align="right"><a href="./diagrammes_séquences"> Retour </a></p>
+
 
 C'est une opération qui peut dépasser la limitation du temps d’exécution serveur (par défaut 30 secondes), aussi elle est réalisée en 2 temps via Ajax.
 
 ![principe_ajax](https://user-images.githubusercontent.com/26385729/63844379-6d6b6200-c988-11e9-983b-b06ce2427ef4.png)
 
-## Le traitement se décompose en :  
+### Le traitement se décompose en :  
 * Chargement des informations de la formation (pré-traitement)
 * 1 ) Pour chaque apprenant de la formation (**preparedinf.php**)
     * déterminer si l'apprenant nécessite une attestation ou non (exclusion des listes)
