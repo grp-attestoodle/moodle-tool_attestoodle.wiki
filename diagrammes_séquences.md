@@ -8,3 +8,6 @@ _Génération des attestations suite_
 
 [3 Obtention des apprenants d'une formation](diag_séq_get_learner)  
 _Génération des attestations suite_
+
+[4 Génération d'une attestation](diag_séq_generer_un)  
+_Opérations nécessaires pour la génération d'une attestation_
