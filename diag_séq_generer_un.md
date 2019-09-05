@@ -8,4 +8,4 @@ Cliquer sur le lien "Générer l'attestation" appel index.php?typepage=learnerde
 ce qui déclenche les traitements suivants :
 ![gener_un_certif](https://user-images.githubusercontent.com/26385729/64319596-0fa8cc80-cfbd-11e9-851d-15c7aec5869e.png)
 
-Create_training_by_category est détaillé dans diag_séq_create_training_by_category
+Create_training_by_category est détaillé [ici](diag_séq_create_training_by_category)  
