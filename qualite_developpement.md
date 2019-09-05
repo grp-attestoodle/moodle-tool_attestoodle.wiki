@@ -10,8 +10,8 @@ Pour nous aider au respect des règles de style de code nous utiliserons le plug
 
 |  Modules Travis  moodle-plugin-ci | Résultat              |
 |-----------------------------------|-----------------------|
-| phplint                           | 47 files. No syntax error found |
-| phpcpd                            | 0.00% duplicated lines out of 11153 total lines of code. |
+| phplint                           | 48 files. No syntax error found |
+| phpcpd                            | 0.00% duplicated lines out of 11229 total lines of code. |
 | phpmd  | FOUND 0 ERRORS AND 32 VIOLATIONS |
 | codechecker | (OK) exited with 0.  |
 | validate | (OK) exited with 0.  |
