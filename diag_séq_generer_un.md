@@ -1,4 +1,5 @@
-Génération d'une attestation
+## Génération d'une attestation<p align="right"><a href="./diagrammes_séquences"> Retour </a></p>
+
 
 A partir du détail d'un apprenant, il est possible de générer une attestation  
 ![mini_ecr_1elv](https://user-images.githubusercontent.com/26385729/64319346-66fa6d00-cfbc-11e9-8d8f-aaec127c6bc2.png)
