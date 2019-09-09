@@ -24,7 +24,9 @@ Dès qu'au moins un apprenant est sélectionné dans la liste (via la case à co
 Une fois un de ces boutons cliqués, la liste se transforme et affiche les apprenants actuellement sélectionnés.
 
 # Modification de la sélection
-Pour en sélectionner d'autres, il faut cliquer sur le bouton [Rechercher apprenants], ce qui a pour effet de réafficher la liste, comme au départ, mais avec les apprenants associés déjà cochés.
+Pour en sélectionner d'autres, il faut cliquer sur le bouton [Rechercher apprenants], ce qui a pour effet de 
+* réafficher la liste, comme au départ, mais avec les apprenants associés déjà cochés ;
+* d'**actualiser la liste** et d'y ajouter les étudiants nouvellement inscrits
 
 ![image](https://user-images.githubusercontent.com/25685520/58858279-7dd0b100-86a7-11e9-8294-aae95e021d64.png)
 
