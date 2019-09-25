@@ -22,6 +22,9 @@ Une fois les jalons enregistrés, les stagiaires peuvent commencer à suivre les
 Il est possible de supprimer un jalon en affectant une valeur de 0 au temps crédité.
 
 ## Notifications
+
+Quand les paramètres d'une formation sont consultés et que des changements sont intervenus dans la constitution des cours, des notifications apparaissent. Elles sont détaillées ici.
+
 ### Suppression d'activités qui étaient jalon
 
 ![control1](https://user-images.githubusercontent.com/26385729/55399858-8d6b3680-554c-11e9-911a-72288acd332d.png)
