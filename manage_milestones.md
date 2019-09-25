@@ -18,6 +18,12 @@ Une fois le formulaire validé, un récapitulatif des jalons ajoutés/modifiés/
 
 Une fois les jalons enregistrés, les stagiaires peuvent commencer à suivre les cours sur la plateforme pour [valider les jalons](validate_milestone). 
 
+## Ajouter un jalon
+Pour ajouter un jalon, il faut juste affecter un temps à l'activité Moodle associée.
+
+### Jalons particuliers
+* Jalon pour [pointer les participants](jalons_de_pointage) à une activité donnée (par exemple dans le cas d'un enseignant qui veut effectuer un relevé de présence).
+
 ## Supprimer un jalon
 Il est possible de supprimer un jalon en affectant une valeur de 0 au temps crédité.
 
