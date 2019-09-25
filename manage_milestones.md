@@ -22,7 +22,7 @@ Une fois les jalons enregistrés, les stagiaires peuvent commencer à suivre les
 Il est possible de supprimer un jalon en affectant une valeur de 0 au temps crédité.
 
 ## Notifications
-### Suppression d'activité jalon
+### Suppression d'activités qui étaient jalon
 
 ![control1](https://user-images.githubusercontent.com/26385729/55399858-8d6b3680-554c-11e9-911a-72288acd332d.png)
 
