@@ -4,6 +4,8 @@
 
 La page de gestion des jalons d’une formation liste toutes les activités avec suivi d'achèvement, déclarées dans la catégorie de cours correspondante. Ces activités sont regroupées par cours.
 
+**IMPORTANT !!!** Avant d'ajouter ou de modifier des jalons, lisez nos **[recommandations](milestone_advices)** en la matière.
+
 Il est possible de filtrer les activités pour n’afficher que celles répondant à certains critères. Chaque cours est suffixé du nombre d’activités affichées à l’écran sur le nombre total d’activités disponibles pour ce cours.
 
 ![09_gerer_jalons](https://user-images.githubusercontent.com/31622244/52851826-6335f480-3117-11e9-8524-19a5ad5d3494.png)
