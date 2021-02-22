@@ -19,7 +19,9 @@ Ce point est probablement le plus complexe à gérer. En effet, s'il est attendu
 
 Adresser une problématique comme celle-là n'est possible que si la formation a été suffisamment scénarisée dans le temps, en amont, pour que soient connus à l'avance la répartition théorique des activités dans les différents intervalles de temps, pour un étudiant qui ferait un parcours nominal.
 
-Ensuite, l'accompagnement des étudiants, ainsi que les éventuelles restrictions d'accès aux activités doivent encourager les étudiants à réaliser les activités en s'approchant du ou des cheminements scénarisés.
+Ensuite, l'accompagnement des étudiants, ainsi que les éventuelles restrictions d'accès aux activités doivent encourager les étudiants à réaliser les activités en s'approchant du ou des cheminements scénarisés. 
+
+/!\ Attention dans Moodle, une activité inaccessible à cause d'une restriction d'accès disparait des calendriers Moodle. Pour éviter ce problème, préférer les paramètres de disponibilité spécifiques à chaque type d'activité.
 
 Enfin, la quantification des jalons (nombre d'heures qui leur sont attribués) doit être considérée au regard de l'ensemble et avec cohérence.
 
