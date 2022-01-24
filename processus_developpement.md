@@ -28,24 +28,27 @@ La chronologie des opérations est décrite dans le diagramme ci-dessous. Il dé
 
 Pour avoir des détails sur chacune des opérations, se reporter aux chapitres dédiés dans cette page.
 
-![Sélection_371](https://user-images.githubusercontent.com/25685520/58569703-ed254b80-8236-11e9-9e1e-a0fb5a80a183.png)
+Coté contributeur (celui qui propose un changement) : 
 
-Un processus complémentaire est aussi défini pour gérer la publication de nouvelles version dans la branche officielle _master_ : 
+1. Création d'une issue
+2. Création d'une branche de travail
+3. Autant de fois que nécessaire : 
+   1. Modif. du code
+   2. Si besoin (modif. de BDD par exemple), mise à jour de `version.php`
+   3. Commit
+4. Une fois le code mature, demande de Pull Request
 
-![image](https://user-images.githubusercontent.com/25685520/58718297-87b79300-83cd-11e9-8369-04f5779fa4e0.png)
+Coté validateur (celui qui valide les propositions ) :
 
-_(source de ces 2 diagrammes ouvrables avec [UMLet](http://umlet.com/) : 
-[attestoodle_processus_developpement.uxf.zip](https://github.com/grp-attestoodle/moodle-tool_attestoodle/files/3241989/attestoodle_processus_developpement.uxf.zip))_
+1. Examen de la proposition
+2. Si besoin, communication, ammendement
+3. Validation fusion dans `master` avec, au passage
+   * mise à jour de la version et de la release dans`version.php` 
+   * mise à jour de `db/upgrade.php` si besoin
+   * étiqueter le commit de fusion (`git tag....` et `git push ...` du tag)
+4. Fermeture de l'issue
 
 ## Concepts et règles
-
-### Les types de développement
-Il existe différent types de tache de développement, que nous nommerons ainsi : 
-* **feature** pour les nouvelles fonctionnalités
-* **hotfix** pour la correction de bugs impactant, présents dans la branche master
-* **bugfix** pour les corrections des autres bugs
-* **perf** pour les améliorations de performances
-* **warning** pour les warnings. A noté que, pour ce dernier point, il n'est pas indispensable de créer une nouvelle branche : ces corrections peuvent être intégrées lors d'autres développement mais devront, dans ce cas, faire l'objet d'un **commit spécifique mensionnant l'issue concernée**. 
 
 ### Les issues
 Ce concept géré par github permet l'expression d'un besoin de développement.
@@ -61,11 +64,9 @@ Une issue peut être etiquetée pour en préciser l'importance en fonction du ty
 
 #### Fermeture d'une issue
 
-Celle-ci intervient en toute fin du processus de développement décrit dans cette page. 
+Celle-ci intervient en toute fin du processus. 
 
-Les issues seront closes en indiquant en commentaire la branche destinatrice de la pull request (principalement _develop_) et le commit concerné sous la forme suivante :
-
-Corrigé sur [nom de la branche] (commit [identifiant de commit])
+Les issues seront closes en indiquant en commentaire le commit de validation de la pull request sous la forme suivante.
 
 ### Les branches
 Quelque soit le type des nouveaux développements, ceux-ci doivent être fait sur une nouvelle branche **Git** de "travail" créée pour l'occasion. 
@@ -87,11 +88,38 @@ Note : _version_ et _release_ sont gérés manuellement et se trouvent dans le f
 Fait automatiquement par Git, à chaque exécution de la commande `git commit...`.
 
 Il est recommandé de faire des commits très régulièrement, pour avoir un suivi plus fin de l'historique, mais aussi avoir une meilleure lisibilité des changements effectués 
-(éviter que les changements importants ne soient noyés dans des modifications mineures). Il faut éviter de grouper dans le même commit des modifications qui ont des objectifs différents, 
-par exemple si un nettoyage du code intervient à l'occasion d'une modification et après une réorganisation de celui-ci, on essaiera de dissocier dans 3 commits distincts, le nettoyage, la restructuration et la modification.
+(éviter que les changements importants ne soient noyés dans des modifications mineures). Il faut éviter de grouper dans le même commit des modifications qui ont des objectifs différents, par exemple si un nettoyage du code intervient à l'occasion d'une modification et après une réorganisation de celui-ci, on essaiera de dissocier dans 3 commits distincts, le nettoyage, la restructuration et la modification.
 
-#### Changement de release
-Un nouveau numéro de release sera généré à chaque fois qu'un des événements décrits ci-dessous se produit.
+#### Changement de version
+
+Cette procédure s'inspire des usages Moodle. Pour plus de détails, voir : 
+* https://docs.moodle.org/dev/Moodle_versions
+* https://docs.moodle.org/dev/Upgrade_API (explique le fonctionnent de l'API upgrade de Moodle)
+* https://docs.moodle.org/dev/version.php (décrit le fichier version.php)
+
+Un changement de version doit être fait : 
+
+* à chaque changement de release (au moment de la fusion dans la branche parente)
+
+* si l'un de ces éléments est ajouté/modifié
+  * contenu de `db/`, `js/`, `lang/`
+  * une classe autochargée
+  * point de configuration
+
+Le numéro de version est constitué de plusieurs champs accolés : 
+"_YYYYMMDDXX_", avec
+* "_YYYYMMDD_" la date (Année sur 4 digits, mois sur 2, jour sur 2). Doit être :
+  * mis à la date du jour si c'est une nouvelle version sur `master`
+  * laissé en l'état si c'est dans une branche de travail
+* "_XX_" un numéro incrémental 
+  * initialisé à "_00_" pour une nouvelle version sur `master`
+  * à _XX_ + 1 pour une nouvelle version dans la branche de travail (ou sur `master` s'il y a plusieurs versions dans la même journée)
+
+Note : Il est accepté que plusieurs commits aient le même numéro de version, même s'ils sont dans des branches de travail différentes, dès lors que les règles ci-dessus sont respectées.
+
+#### Changement de release
+
+Un nouveau numéro de release sera généré à chaque fusion d'une branche de travail (à la fermeture d'une issue).
 
 Le numéro de release est définit comme suit, avec un prefixe "**_v_**" :
 
@@ -101,71 +129,74 @@ où
 
 * **_X_** sera incrémenté lors de mise à jour majeures (changement de paradigme)
 * **_Y_** sera incrémenté lors de l'implémentation de nouvelles fonctionnalités
-* **_Z_** sera incrémenté lors de corrections de bugs
+* **_Z_** sera incrémenté à chaque fusion de branche de travail
 
-#### Changement de version
+Ce sera au validateur de mettre à jour la release au moment de la fusion avec la branche de production (`master` ), afin d'être en mesure de vérifier que les numéros de release choisis n'existent pas déjà dans cette branche.
 
-Cette procédure s'inspire des usages Moodle. Pour plus de détails, voir : 
-* https://docs.moodle.org/dev/Moodle_versions
-* https://docs.moodle.org/dev/Upgrade_API (explique le fonctionnent de l'API upgrade de Moodle)
-* https://docs.moodle.org/dev/version.php (décrit le fichier version.php)
+#### Mise à jour de upgrade.php
 
-La phrase suivante est importante : "_YYYYMMDD is the date of the branching point. If on master, a branch has not happened, so it should be set to the current date. Otherwise it should not be changed (left as it was)_"
-
-"_branching point_" doit être compris comme toutes opérations :
-* à la création de la nouvelle branche de travail (au début du travail)
-* lors d'une fusion dans une branche stable (à la fin du travail)
-
-Le numéro de version est constitué de plusieurs champs accolés : 
-"_YYYYMMDDXX_", avec
-* "_YYYYMMDD_" la date (Année sur 4 digits, mois sur 2, jour sur 2) du "_branching point_" 
-* "_XX_" un numéro incrémental initialisé à "_00_" pour la première version du jour, ou _XX_ + 1 si une version existe déjà dans la branche avec la date courante.
-
-Par exemple : 
-- le 1er mai 2019 Léon fusionne dans la branche "_develop_" sa branche de travail, avant de le faire il créer un dernier commit de mise à jour de `version.php` (et d'`upgrade.php` si besoin) contenant `version=2019050100`
-- quelques minutes après, Edmont fusionne une autre branche de travail dans "_develop_", lui aussi créer un dernier commit, avec `version=2019050101`
-- 2 heures après, Léon fait une nouvelle fusion de sa branche dans "_develop_", cette fois avec `version=2019050102`
-- ...etc
-
-Un nouveau numéro de version sera donc généré : 
-* dans le 1er commit à la création d'une branche de travail
-* dans le dernier commit juste avant la fusion d'une branche de travail dans "_develop_"
-* dans le dernier commit juste avant une fusion vers "_master_"
-* dans chaque commit qui inclut un changement de la structure d'au moins une table du plugin en base (Ajout/suppression de table, ajout/modification/suppression de champs). Rappel : Toutes les tables concernées sont préfixées `mdl_tool_attestoodle_`
-
-A chaque changement de numéro de version, ne pas oublier de faire un chercher/remplacer de l'ancien numéro de version dans `db/upgrade.php`, par le nouveau. Plus globalement, il faut **chercher toutes les modifications de `db/upgrade.php` introduites par cette branche depuis sa création et remplacer le numéro de version par le nouveau, dans chacune des nouvelles conditions introduites**.
+A chaque changement de release et du numéro de version qui va avec, ne pas oublier de faire une recherche de l'ancien numéro de version dans `db/upgrade.php`, pour le remplacer par le nouveau. Plus globalement, il faut chercher toutes les modifications de `db/upgrade.php` introduites par cette branche depuis sa création et y remplacer le numéro de version par le nouveau (celui qui sera connu dans `master`).
 
 En effet, pour éviter des problèmes (voir issue #89), le numéro de version doit toujours être en cohérence dans les fichiers suivants : 
 * `version.php`
 * `db/upgrade.php` 
 
-L'exemple ci-dessous montre 3 taches de développement distinctes (branche A, B et C) réalisées dans des sous-branches dédiées. Chacune des branches inclue un changement de la structure de la base de données (commit avec un fond rouge). En parallèle, un hotfix se produit sur master, avec lui-aussi un changement en base. Il permet d'illustrer l'évolution de la valeur de `$version` dans le fichier `version.php` (par exemple 'version 2019050100' sur le commit c3) et l'évolution associée des conditions dans le fichier `db/upgrade.php` (par exemple 'maj B si version < 2019050100' sur le commit c3, qui signifie qu'en cas d'upgrade vers ce commit, il faudra faire la modif en base introduite par la branche B si la version de départ est < 2019050100) : 
+#### Exemple
 
-![image](https://user-images.githubusercontent.com/25685520/58694800-2b844d00-8394-11e9-8b1a-86882f834cb2.png)
+L'exemple ci-dessous montre 3 taches de développement distinctes (branche A, B et C) réalisées dans des branches de travail dédiées. Chacune des branches inclue un changement de la structure de la base de données (commit avec un fond rouge). En parallèle, un hotfix se produit sur master, avec lui-aussi un changement en base. Il permet d'illustrer l'évolution des valeurs de `$version` et de `$release` dans le fichier `version.php` , ainsi que l'évolution associée des conditions dans le fichier `db/upgrade.php` (par exemple 'maj A si version < 2019050101' sur le commit c5, qui signifie qu'en cas d'upgrade vers ce commit, il faudra faire la modif en base introduite par la branche A si la version de départ est < 2019050101) : 
 
-(source [UMLet](https://umlet.com) : [attestoodle_processus_developpement_versions.uxf.zip](https://github.com/grp-attestoodle/moodle-tool_attestoodle/files/3240648/attestoodle_processus_developpement_versions.uxf.zip))
+![](images/attestoodle_processus_developpement_versions.png)
 
-Cette stratégie permet de garantir la bonne mise à jour de la structure de la base de données dans la plupart des cas d'upgrade, mais ATTENTION, pas tous. Par exemple, un upgrade de c13 vers c14 raterait la mise à jour D faite dans le commit c12 (hotfix sur master). Plus généralement, attention aux upgrades de sous-branche vers branche (s'il y a eu des modifs de BD dans la branche depuis la création de la sous-branche et si le numéro de version a été réactualisé dans la sous-branche).
+(source [UMLet](https://umlet.com) : [attestoodle_processus_developpement_versions.uxf.zip](images/attestoodle_processus_developpement_versions.uxf.zip))
+
+Cette stratégie permet de garantir la bonne mise à jour de la structure de la base de données dans la plupart des situations d'upgrade. Par exemple, pour un upgrade ddes commits c1 vers c9, dans le commit de départ, c1, la version est 2019042500, or dans l'`upgrade.php`, dans c9, il est écrit qu'il faut faire la mise à jour de BD introduite en branche A (maj A) si la version de départ est inférieure à 2019051100, B si inférieur à 2019052500 et D (branche master) si inférieur à 2019050100. Ainsi 3 mises à jour de base de données seront faites lors de la première visite d'une page d'administration sur la plateforme. 
 
 ### Les Pull requests
-Le concept de "pull request" est une fonctionnalité apporté par github pour faire exister une étape de validation avant de fusionner des branches.
+Le concept de "pull request" (PR) est une fonctionnalité apporté par github pour faire exister une étape de validation ou un développeur qui propose une modification, appelons-le le "**contributeur**", propose une amélioration à l'équipe de développement, appelons-la le "**validateur**". La validation se fait donc en 2 étapes : 
+
+1. le contributeur créer une PR
+2. le validateur accepte la PR, après éventuellement un dialogue avec le contributeur, voire quelques demandes des changements
 
 Pour une documentation plus globale sur les *pull request* : https://help.github.com/categories/collaborating-with-issues-and-pull-requests/
 
-Avec notre organisation, il existe 3 scénarios de fusion possibles avec des conditions différentes :
-* d'une branche de travail vers **_develop_** quand le développeur estime avoir fini son développement en cours ;
-* de **_develop_** vers **_master_** pour publier un ensemble de changements, après qu'ils aient été testés par un tiers, de préférence dans d'autres conditions.
-* d'une branche de travail vers **_master_** pour publier rapidement un "hotfix" quand le développeur a un niveau de confiance suffisant sur sa correction (évidemment ce scénario devrait être aussi rare que possible)
+#### Demander une PR
 
-Une fois les conditions satisfaites, une **pull request** peut donc être initiée (voir https://help.github.com/articles/creating-a-pull-request/) vers la branche de destination. 
+Quand le contributeur pense que son code est suffisament mur pour être soumis pour une intégration en production, une PR peut donc être initiée (voir https://help.github.com/articles/creating-a-pull-request/) vers la branche `master`. 
 
-Si nécessaire, des échanges pourront se faire dans les _commentaires_ de la pull request afin d'apporter des éclaircissements ou appliquer des correctifs éventuels dans de nouveaux commits. 
+#### Valider une PR
 
-Systématiquement, avant de valider cette pull request, un dernier commit de mise à jour de version sera inséré, pour :
-* Mettre à jour le numéro de `version` dans `version.php` ;
-* Contrôler, voire corriger, le nom de `release`, afin d'assurer une cohérence de nommage avec les règles présentées ici et en considérant les autres releases déjà existantes.
+Si nécessaire, des échanges pourront se faire dans les _commentaires_ de la pull request afin d'apporter des éclaircissements ou de demander des correctifs éventuels dans de nouveaux commits. 
 
-Ces étapes terminées, la pull request pourra être acceptée, par le développeur lui-même s'il s'agit d'une fusion vers _develop_ ou d'un hotfix, par un tiers de l'équipe technique pour une fusion vers _master_.
+Le validateur pourra examiner la PR depuis l'interface web par exemple. En revanche pour la valider, **merci de ne pas le faire en ligne**, mais plutôt en CLI pour être en mesure de modifier le fichier `version.php` (comme décrit plus haut) au sein du commit de fusion. Ce qui permet d'avoir un historique plus lisible.
+
+Exemple pour valider une PR n°5 provenant de la branche "issue_56_bug" (prérequis : disposer d'un dépôt local propre et à jour avec la prod) :
+
+```bash
+git checkout master # se placer sur la branche de prod
+git merge --no-ff --no-commit issue_56_bug # initier la fusion (sans la finir)
+# Modifier les fichiers qui doivent l'être quand une PR est acceptée (version.php au minimum)
+git add version.php # Ajout du/des fichier/s modifiés au futur commit de fusion
+git commit -m "Acceptation pull request #5" # clore la PR, en faisant référence à son numéro après le '#'
+git push origin master # Publier cette acceptation de PR 
+```
+
+#### Travailler depuis un fork du dépôt officiel
+
+Pour les timides, il est possible de travailler dans son propre dépôt plutôt que dans une branche dans le dépôt officiel. Demander et valider une PR reste possible, mais avec quelques étapes supplémentaires.
+
+Coté contributeur, **Avant de commencer son travail** le contributeur doit faire son fork correctement, c'est-à-dire se connecter au dépôt officiel avec son compte et y demander la création d'un fork. En effet, pour pouvoir faire une PR plus tard, il faudra que le dépôt officiel ait connaissance du fork. Voir https://docs.github.com/en/get-started/quickstart/fork-a-repo.
+
+Au moment de faire la demande de PR, dans la page de comparaison, il faudra cliquer sur le lien "**compare across forks**"
+
+Coté validateur, il faudra au préalable se créer une branche pour y accueillir les commits provenant du fork. Le reste de la procédure reste inchangé.
+
+Exemple pour valider une PR n°6 provenant de la branche "issue_57_bug" d'un fork "toto/essai.git" (prérequis : disposer d'un dépôt local propre et à jour avec la prod) :
+
+```bash
+git checkout -b toto-issue_57_bug # créer une branche pour accueillir le code de la PR
+git pull https://github.com/toto/essai.git issue_57_bug # y-récupérer le code de la PR
+# la suite se fait selon la procédure déjà décrite
+```
 
 ### Etiquetage des fusions sur _master_
 
@@ -173,7 +204,12 @@ Les commits de fusion dans la branche officielle _master_ devront faire l'objet 
 
 Ce tag aura comme nom que le numéro de release tel qu'il existe dans le fichier `version.php`. 
 
-Exemple : un développement est fait. `version.php` contient la nouvelle release '_v1.4.1_', le dernier commit de ce développement porte le numéro _e05ab2_. Il fait l'objet d'une pull request. Elle est est acceptée, ce qui produit un nouveau commit de fusion dans la branche _master_, le commit _123456_. L'équipe technique exécute alors l'instruction Git `git tag v1.4.1 -m "release v1.4.1 introduisant ..." 123456`
+Exemple : un développement est fait. `version.php` contient la nouvelle release '_v1.4.1_', le dernier commit de ce développement porte le numéro _e05ab2_. Il fait l'objet d'une pull request. Elle est est acceptée, ce qui produit un nouveau commit de fusion dans la branche _master_, le commit _123456_. L'équipe technique exécute alors l'instruction Git.
+
+```
+git tag v1.4.1 -m "release v1.4.1 introduisant ..." 123456
+git push origin v1.4.1
+```
 
 ### Mise à jour du wiki
 
