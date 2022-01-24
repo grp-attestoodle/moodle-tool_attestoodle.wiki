@@ -117,7 +117,7 @@ Le numéro de version est constitué de plusieurs champs accolés :
 
 Note : Il est accepté que plusieurs commits aient le même numéro de version, même s'ils sont dans des branches de travail différentes, dès lors que les règles ci-dessus sont respectées.
 
-#### Changement de release
+#### Changement de release
 
 Un nouveau numéro de release sera généré à chaque fusion d'une branche de travail (à la fermeture d'une issue).
 
@@ -163,7 +163,7 @@ Pour une documentation plus globale sur les *pull request* : https://help.github
 
 Quand le contributeur pense que son code est suffisament mur pour être soumis pour une intégration en production, une PR peut donc être initiée (voir https://help.github.com/articles/creating-a-pull-request/) vers la branche `master`. 
 
-#### Valider une PR
+#### Valider une PR
 
 Si nécessaire, des échanges pourront se faire dans les _commentaires_ de la pull request afin d'apporter des éclaircissements ou de demander des correctifs éventuels dans de nouveaux commits. 
 
