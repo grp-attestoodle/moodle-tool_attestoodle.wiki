@@ -167,7 +167,15 @@ Quand le contributeur pense que son code est suffisament mur pour être soumis p
 
 Si nécessaire, des échanges pourront se faire dans les _commentaires_ de la pull request afin d'apporter des éclaircissements ou de demander des correctifs éventuels dans de nouveaux commits. 
 
-Le validateur pourra examiner la PR depuis l'interface web par exemple. En revanche pour la valider, **merci de ne pas le faire en ligne**, mais plutôt en CLI pour être en mesure de modifier le fichier `version.php` (comme décrit plus haut) au sein du commit de fusion. Ce qui permet d'avoir un historique plus lisible.
+Le validateur pourra examiner la PR depuis l'interface web par exemple. 
+
+Une PR pourra être validée si :
+
+* le validateur ne trouve pas de problème dans les modifs de code introduites
+* le test du plugin tel qu'il est dans le dernier commit de la PR ne pose pas de problème
+* que les tests d'[intégration continue](continuous_integration.md) exécutés au dernier push sur github passent
+
+En revanche pour la valider, **merci de ne pas le faire en ligne**, mais plutôt en CLI pour être en mesure de modifier le fichier `version.php` (comme décrit plus haut) au sein du commit de fusion. Ce qui permet d'avoir un historique plus lisible.
 
 Exemple pour valider une PR n°5 provenant de la branche "issue_56_bug" (prérequis : disposer d'un dépôt local propre et à jour avec la prod) :
 
