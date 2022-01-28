@@ -173,7 +173,7 @@ Une PR pourra être validée si :
 
 * le validateur ne trouve pas de problème dans les modifs de code introduites
 * le test du plugin tel qu'il est dans le dernier commit de la PR ne pose pas de problème
-* que les tests d'[intégration continue](continuous_integration.md) exécutés au dernier push sur github passent
+* que les tests d'[intégration continue](continuous_integration) exécutés au dernier push sur github passent
 
 En revanche pour la valider, **merci de ne pas le faire en ligne**, mais plutôt en CLI pour être en mesure de modifier le fichier `version.php` (comme décrit plus haut) au sein du commit de fusion. Ce qui permet d'avoir un historique plus lisible.
 

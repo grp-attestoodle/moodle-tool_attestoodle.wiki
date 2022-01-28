@@ -24,6 +24,6 @@
 [Processus de développement](processus_developpement)<br/>
  *Organisation et règles du projet autour du travail de développement, pour ce plugin*
 
-[Intégration continue](Continuous_integration.md)<br/>
+[Intégration continue](continuous_integration)<br/>
  *Contrôle automatique du code poussé sur le dépôt github du projet*
 
