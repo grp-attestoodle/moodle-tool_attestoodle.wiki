@@ -4,7 +4,6 @@
 * [Introduction](#introduction)
 * [Processus de développement](#processus-de-d%C3%A9veloppement)
 * [Concepts et règles](#concepts-et-r%C3%A8gles)
-  * [Les types de développement](#les-types-de-d%C3%A9veloppement)
   * [Les issues](#les-issues)
   * [Les branches](#les-branches)
   * [Release, version et commit](#release-version-et-commit)
@@ -30,23 +29,24 @@ Pour avoir des détails sur chacune des opérations, se reporter aux chapitres d
 
 Coté contributeur (celui qui propose un changement) : 
 
-1. Création d'une issue
-2. Création d'une branche de travail
-3. Autant de fois que nécessaire : 
+1. (web) Création d'une issue
+2. (cli) Depuis `master`, création d'une branche de travail
+3. (cli) Autant de fois que nécessaire : 
    1. Modif. du code
    2. Si besoin (modif. de BDD par exemple), mise à jour de `version.php`
-   3. Commit
-4. Une fois le code mature, demande de Pull Request
+   3. `git commit...`
+4. (cli) `git push...`
+5. (web) Une fois le code mature, demande de Pull Request
 
 Coté validateur (celui qui valide les propositions ) :
 
-1. Examen de la proposition
-2. Si besoin, communication, ammendement
-3. Validation fusion dans `master` avec, au passage
+1. (web/cli) Examen/test de la proposition
+2. (web) Si besoin, communication, ammendement
+3. (cli) Validation fusion dans `master` avec, au passage
    * mise à jour de la version et de la release dans`version.php` 
    * mise à jour de `db/upgrade.php` si besoin
-   * étiqueter le commit de fusion (`git tag....` et `git push ...` du tag)
-4. Fermeture de l'issue
+   * étiqueter le commit de fusion avec la release (`git tag....` et `git push ...` du tag)
+4. Fermeture de l'issue (si elle n'a pas déjà été fermée automatiquement)
 
 ## Concepts et règles
 
