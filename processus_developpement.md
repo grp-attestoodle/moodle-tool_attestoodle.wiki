@@ -35,18 +35,21 @@ Coté contributeur (celui qui propose un changement) :
    1. Modif. du code
    2. Si besoin (modif. de BDD par exemple), mise à jour de `version.php`
    3. `git commit...`
-4. (cli) `git push...`
-5. (web) Une fois le code mature, demande de Pull Request
+4. (cli) précontrôle de conformité du code source (par exemple avec le plugin Moodle [local_codechecker](https://moodle.org/plugins/local_codechecker)) et corrections éventuelles
+5. (cli)`git push...`
+6. Observer le nouveau commit sur github et surveiller le passage au vert de la coche (voir [la doc sur l'intégration continue](continuous_integration))
+7. (web) Une fois le code mature et les éventuelles non conformités corrigées, demande de Pull Request
 
 Coté validateur (celui qui valide les propositions ) :
 
 1. (web/cli) Examen/test de la proposition
 2. (web) Si besoin, communication, ammendement
-3. (cli) Validation fusion dans `master` avec, au passage
-   * mise à jour de la version et de la release dans`version.php` 
+3. (cli) Validation fusion de la PR dans `master` (voir chapitre plus loin pour le faire avec Git) avec, au passage
+   * mise à jour de `$version` et de `$release` dans`version.php` 
+   * complément de `CHANGES.md`
    * mise à jour de `db/upgrade.php` si besoin
-   * étiqueter le commit de fusion avec la release (`git tag....` et `git push ...` du tag)
-4. Fermeture de l'issue (si elle n'a pas déjà été fermée automatiquement)
+4. Fermeture de l'issue concernée
+5. Etiqueter le commit de fusion avec la release (`git tag v....` et `git push v...` du tag)
 
 ## Concepts et règles
 
@@ -183,7 +186,7 @@ Exemple pour valider une PR n°5 provenant de la branche "issue_56_bug" (préreq
 git checkout master # se placer sur la branche de prod
 git merge --no-ff --no-commit issue_56_bug # initier la fusion (sans la finir)
 # Modifier les fichiers qui doivent l'être quand une PR est acceptée (version.php au minimum)
-git add version.php # Ajout du/des fichier/s modifiés au futur commit de fusion
+git add version.php CHANGES.md # Ajout du/des fichier/s modifiés au futur commit de fusion
 git commit -m "Acceptation pull request #5" # clore la PR, en faisant référence à son numéro après le '#'
 git push origin master # Publier cette acceptation de PR 
 ```
@@ -206,7 +209,7 @@ git pull https://github.com/toto/essai.git issue_57_bug # y-récupérer le code 
 # la suite se fait selon la procédure déjà décrite
 ```
 
-### Etiquetage des fusions sur _master_
+### Etiquetage de la nouvelle release sur _master_
 
 Les commits de fusion dans la branche officielle _master_ devront faire l'objet d'un étiquetage avec le numéro de release, pour une meilleure lisibilité de l'historique principal dans Git.
 
@@ -214,9 +217,27 @@ Ce tag aura comme nom que le numéro de release tel qu'il existe dans le fichier
 
 Exemple : un développement est fait. `version.php` contient la nouvelle release '_v1.4.1_', le dernier commit de ce développement porte le numéro _e05ab2_. Il fait l'objet d'une pull request. Elle est est acceptée, ce qui produit un nouveau commit de fusion dans la branche _master_, le commit _123456_. L'équipe technique exécute alors l'instruction Git.
 
-```
+```bash
 git tag v1.4.1 -m "release v1.4.1 introduisant ..." 123456
-git push origin v1.4.1
+git push origin v1.4.1 # déclenche aussi le workflow de publication sur moodle.org
+```
+
+### Publication d'une nouvelle release sur moodle.org
+
+Depuis la realease v1.10.1 (en particulier du commit [3484cb4](https://github.com/grp-attestoodle/moodle-tool_attestoodle/commit/3484cb4ff4848062b153e4a705b8bf322470e5e8)), l'opération décrite ici **n'est plus nécessaire**. En effet, l'etiquetage de chaque release, décrit au chapitre précédent, déclenche automatiquement le workflow github `Releasing in the Plugins directory` qui créer automatiquement la nouvelle release sur [moodle.org]( https://moodle.org/plugins/tool_attestoodle).
+
+Notes : 
+
+* le workflow est défini dans `.github/workflows/moodle-release.yml`
+* pour plus d'info, voir [moodle-plugin-release](https://github.com/moodlehq/moodle-plugin-release)
+
+```
+   Procédure obsolète :
+   
+   1. Récupérer une archive zip du projet (par exemple depuis github, ce qui reviens à télécharger : https://github.com/grp-attestoodle/moodle-tool_attestoodle/archive/refs/heads/master.zip)
+   2. Modifier l'archive pour renommer le dossier à la racine, en 'attestoodle'
+   3. Se connecter sur https://moodle.org/plugins/tool_attestoodle (il faudra utiliser un compte sur la liste des 'maintainers' du plugin)
+   4. Ouvrir l'onglet `Developer zone`, cliquer sur `Add a new version`
 ```
 
 ### Mise à jour du wiki
