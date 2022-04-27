@@ -27,3 +27,5 @@
 [Intégration continue](continuous_integration)<br/>
  *Contrôle automatique du code poussé sur le dépôt github du projet*
 
+[Banque de requêtes pour Attestoodle](query_bank)<br/>
+ *Extension du reporting natif via l'utilisation du plugin [configurable report](https://docs.moodle.org/400/en/Configurable_reports)*
