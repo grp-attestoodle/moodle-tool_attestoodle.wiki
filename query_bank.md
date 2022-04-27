@@ -29,3 +29,6 @@ where 1
 	%%FILTER_SEARCHTEXT_attestation:c.id:=%%
 order by genere_le, "module.instance"
 ```
+
+Note : 
+Ce rapport utilise 3 filtres 'Chercher le texte' (en Français).
