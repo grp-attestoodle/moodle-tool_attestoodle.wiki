@@ -24,3 +24,9 @@ Pour la gestion des différents parcours de [formation](concept_formation) suivi
 
 * Voir la [liste des formations](trainings_list)
 
+## Extension du reporting
+
+En dehors des quelques fonctionnalités de reporting déjà incluses, il est possible d'avoir d'autres rapports, sans effort de développement, en utilisant le plugin [configurable report](https://docs.moodle.org/400/en/Configurable_reports). 
+
+Voir notre [banque de requêtes pour Attestoodle](query_bank)
+
