@@ -64,11 +64,11 @@ Pour ça, il faut saisir le nom abrégé de la formation à ajouter et cliquer [
 
 ![image](https://user-images.githubusercontent.com/25685520/187949955-ad686c3a-ba42-48a4-8687-bbe0dd518498.png)
 
-Un formulaire similaire à celui pour la gestion des jalons s'ouvre pour l'espace cours choisit. Il permet d'y paramétrer les jalons de cette nouvelle formation.
+Un formulaire similaire à celui pour la gestion des jalons s'ouvre pour l'espace cours choisit. Il permet d'y paramétrer les jalons de ce nouvel espace cours.
 
-Il est possible de reprendre la définition des jalons de ce cours plus tard, comme pour les autres cours de la formation, via le formulaire de gestion des jalons.
+**/!\ Attention !** Pour que l'espace cours soit bien ajouté à la formation, il faut définir au moins un jalon dans le formulaire en question.
 
-/!\ Attention ! Pour que l'espace cours soit bien ajouté à la formation, il faut définir au moins un jalon dans le formulaire présenté ci-dessus.
+Il est possible de reprendre la définition des jalons de ce cours plus tard, comme pour les autres cours de la formation, via le formulaire de gestion des jalons déjà évoqué.
 
 ## Gestion des aprenants
 Cette gestion se fait au travers d'un formulaire spécifique, accessible en cliquant sur le lien dédié.
