@@ -5,6 +5,7 @@ Sommaire
   * [Paramètres de la formation](#paramètres-de-la-formation)
   * [Gestion du modèle](#gestion-du-modèle)
   * [Gestion des jalons](#gestion-des-jalons)
+  * [Ajout d'un cours](#ajout-dun-cours)
   * [Gestion des apprenants](#gestion-des-aprenants)
   * [Rapports et attestations](#rapports-et-attestations)
 
