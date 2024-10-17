@@ -11,16 +11,12 @@
   * [Etiquetage des fusions sur _master_](#etiquetage-des-fusions-sur-master)
 
 ## Introduction
-Pour satisfaire aux exigences de qualité du code, l'utilisation de **Git** s'est imposée.
 
-Les objectifs sont les suivants : 
-* tracabilité rigoureuse (au sens qualité du terme) des développements ;
-* maitrise des contributions des différents acteurs, prévention notamment 
-  * des conflits dans le code en cas de modification croisée ;
-  * des regressions ;
-* isolation des versions mises en production, de celles en cours de développement
-* documentation détaillée de l'historique du projet (d'où le nécessaire soin à accorder à la lisibilité des commits et à leur bon découpage)
-* ...
+Ce projet fait l'objet d'un contrôle de révision avec Git.
+
+La présente page entends préciser la manière d'utiliser ce dépôt pour permettre une collaboration harmonieuse entre les différentes équipes qui pourraient travailler au développement d'Attestoodle.
+
+Sachez qu'un projet de test, https://github.com/grp-attestoodle/moodle-tool_attestoodle_test, existe pour disposer d'un Moodle avec lequel Attestoodle est pleinement utilisable et testable.
 
 ## Processus de développement
 La chronologie des opérations est décrite dans le diagramme ci-dessous. Il décrit la succession des opérations à effectuer quand un nouveau travail de développement sur le plugin est initié. Chaque travail de développement étant considéré comme étant le traitement d'une issue.
