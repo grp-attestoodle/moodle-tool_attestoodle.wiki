@@ -29,16 +29,22 @@ Pour avoir des détails sur chacune des opérations, se reporter aux chapitres d
 
 Coté contributeur (celui qui propose un changement) : 
 
-1. (web) Création d'une issue
+1. (web) Création d'une issue sur le dépôt github
+
+Depuis le dossier racine du dépôt local
+
 2. (cli) Depuis `master`, création d'une branche de travail
 3. (cli) Autant de fois que nécessaire : 
    1. Modif. du code
    2. Si besoin (modif. de BDD par exemple), mise à jour de `version.php`
    3. `git commit...`
-4. (cli) précontrôle de conformité du code source (par exemple avec le plugin Moodle [local_codechecker](https://moodle.org/plugins/local_codechecker)) et corrections éventuelles
+4. (cli) précontrôle de conformité du code source (par exemple avec le plugin Moodle [local_codechecker](https://moodle.org/plugins/local_codechecker)) et corrections éventuelles (voir [la page dédiée à l'intégration continue](continuous_integration) pour plus de détails)
 5. (cli)`git push...`
 6. Observer le nouveau commit sur github et surveiller le passage au vert de la coche (voir [la doc sur l'intégration continue](continuous_integration))
-7. (web) Une fois le code mature et les éventuelles non conformités corrigées, demande de Pull Request
+
+A nouveau sur le dépôt github
+
+7. (web) Une fois le code mature et les éventuelles non conformités corrigées, demande de Pull Request sur le dépôt github
 
 Coté validateur (celui qui valide les propositions ) :
 
@@ -138,11 +144,11 @@ Ce sera au validateur de mettre à jour la release au moment de la fusion avec l
 
 #### Mise à jour de upgrade.php
 
-A chaque changement de release et du numéro de version qui va avec, ne pas oublier de faire une recherche de l'ancien numéro de version dans `db/upgrade.php`, pour le remplacer par le nouveau. Plus globalement, il faut chercher toutes les modifications de `db/upgrade.php` introduites par cette branche depuis sa création et y remplacer le numéro de version par le nouveau (celui qui sera connu dans `master`).
+A chaque changement de release et du numéro de version qui va avec, ne pas oublier de compléter `db/upgrade.php` si la nouvelle version/branche impacte la structure de la base de données.
 
-En effet, pour éviter des problèmes (voir issue #89), le numéro de version doit toujours être en cohérence dans les fichiers suivants : 
-* `version.php`
-* `db/upgrade.php` 
+Par exemple, pour éviter des problèmes comme celui vu dans l'issue #89.
+
+Rappel : il est important que le numéro de version change après un changement de structure de BD, pour pouvoir utiliser la version comme critère pour déclencher ou non la mise à jour de structure nécessaire.
 
 #### Exemple
 
@@ -222,7 +228,7 @@ git tag v1.4.1 -m "release v1.4.1 introduisant ..." 123456
 git push origin v1.4.1 # déclenche aussi le workflow de publication sur moodle.org
 ```
 
-### Publication d'une nouvelle release sur moodle.org
+### Publication d'une nouvelle release sur moodle.org
 
 Depuis la realease v1.10.1 (en particulier du commit [3484cb4](https://github.com/grp-attestoodle/moodle-tool_attestoodle/commit/3484cb4ff4848062b153e4a705b8bf322470e5e8)), l'opération décrite ici **n'est plus nécessaire**. En effet, l'etiquetage de chaque release, décrit au chapitre précédent, déclenche automatiquement le workflow github `Releasing in the Plugins directory` qui créer automatiquement la nouvelle release sur [moodle.org]( https://moodle.org/plugins/tool_attestoodle).
 

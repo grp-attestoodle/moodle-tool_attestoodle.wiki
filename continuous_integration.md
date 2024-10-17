@@ -2,7 +2,7 @@
 
 The aims of this document is to explains how continuous integration is set up inside this project to ensure automatic code checks when new commits are pushed to the github repository.
 
-## Context
+## Context
 
 Previously (before January 2022), this project was setup with travis-ci.org integration, but due to travis commercial plan changed (migration from free `.org` to paid solution `.com`, see  https://docs.moodle.org/dev/Travis_integration) the team decided to move to an open source alternative : [Github Actions integration](https://docs.moodle.org/dev/Github_actions_integration).
 
@@ -43,7 +43,30 @@ To detect problem before pushing to repository, some tools may help.
 
 ### Code Checker
 
-Install https://github.com/moodlehq/moodle-local_codechecker plugin to your Moodle platform 
+Install [local_codechecker](https://github.com/moodlehq/moodle-local_codechecker) plugin, which is a wrapper to [CodeSniffer project](https://github.com/squizlabs/PHP_CodeSniffer), to your Moodle platform.
+
+This plugin may be used from your Moodle web interface (visit `https://your_moodle_url/local/codechecker/`).
+
+CLI operations, however, are more practicals, as they also allows launch of automatic fixes.
+
+Tests can be run with
+
+```sh
+cd /path/to/moodle/root/folder
+php local/codechecker/vendor/squizlabs/php_codesniffer/bin/phpcs --config-set default_standard moodle
+php local/codechecker/vendor/squizlabs/php_codesniffer/bin/phpcs admin/tool/attestoodle
+```
+
+And re-run as many time as needed by reexecuting the last command.
+
+[!NOTE]
+To run tests on only one php file, its path can be added at the end of the command (for instance `php local/codechecker/vendor/squizlabs/php_codesniffer/bin/phpcs admin/tool/attestoodle/lib.php`).
+
+Automatic corrections can be done with
+
+```sh
+php local/codechecker/vendor/squizlabs/php_codesniffer/bin/phpcbf -v -p admin/tool/attestoodle/
+```
 
 ## Troubleshooting
 
