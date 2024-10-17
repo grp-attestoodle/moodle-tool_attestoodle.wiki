@@ -27,12 +27,12 @@ La chronologie des opérations est décrite dans le diagramme ci-dessous. Il dé
 
 Pour avoir des détails sur chacune des opérations, se reporter aux chapitres dédiés dans cette page.
 
+* `(web)` signifie une action à faire sur l'interface web github
+* `(cli)` signifie une action à faire en CLI dans le dépôt local du projet Attestoodle.
+
 Coté contributeur (celui qui propose un changement) : 
 
 1. (web) Création d'une issue sur le dépôt github
-
-Depuis le dossier racine du dépôt local
-
 2. (cli) Depuis `master`, création d'une branche de travail
 3. (cli) Autant de fois que nécessaire : 
    1. Modif. du code
@@ -40,10 +40,7 @@ Depuis le dossier racine du dépôt local
    3. `git commit...`
 4. (cli) précontrôle de conformité du code source (par exemple avec le plugin Moodle [local_codechecker](https://moodle.org/plugins/local_codechecker)) et corrections éventuelles (voir [la page dédiée à l'intégration continue](continuous_integration) pour plus de détails)
 5. (cli)`git push...`
-6. Observer le nouveau commit sur github et surveiller le passage au vert de la coche (voir [la doc sur l'intégration continue](continuous_integration))
-
-A nouveau sur le dépôt github
-
+6. (web) Observer le nouveau commit sur github et surveiller le passage au vert de la coche (voir [la doc sur l'intégration continue](continuous_integration))
 7. (web) Une fois le code mature et les éventuelles non conformités corrigées, demande de Pull Request sur le dépôt github
 
 Coté validateur (celui qui valide les propositions ) :
@@ -51,11 +48,10 @@ Coté validateur (celui qui valide les propositions ) :
 1. (web/cli) Examen/test de la proposition
 2. (web) Si besoin, communication, ammendement
 3. (cli) Validation fusion de la PR dans `master` (voir chapitre plus loin pour le faire avec Git) avec, au passage
-   * mise à jour de `$version` et de `$release` dans`version.php` 
+   * mise à jour de `$version` et de `$release` dans `version.php` (voir [la doc officielle](https://moodledev.io/docs/4.4/apis/commonfiles/version.php)).
    * complément de `CHANGES.md`
-   * mise à jour de `db/upgrade.php` si besoin
-4. Fermeture de l'issue concernée
-5. Etiqueter le commit de fusion avec la release (`git tag v....` et `git push v...` du tag)
+4. (web) Fermeture de l'issue concernée
+5. (cli) Etiqueter le commit de fusion avec la release (`git tag v....` et `git push v...` du tag)
 
 ## Concepts et règles
 
@@ -83,6 +79,15 @@ Quelque soit le type des nouveaux développements, ceux-ci doivent être fait su
 Cette nouvelle branche doit respecter le nommage suivant :
 `issue_[n° issue]_[type de développement]`
 où [_type de développement_] correspond à un des noms définis dans le chapitre concerné
+
+### Modification de la structure de la base de données
+
+Rappel : La base de données ne doit pas être directement modifiée, il faut utiliser le processus exigé par Moodle [XMLDB editor](https://docs.moodle.org/dev/XMLDB_Documentation). Voir 
+
+* [upgrade API](https://moodledev.io/docs/4.4/guides/upgrade)
+* [db/upgrade.php](https://moodledev.io/docs/4.4/apis/commonfiles#dbupgradephp)
+
+Par exemple si `version.php` n'est pas changé au bon moment et que `db/upgrade.php` n'est pas mis à jour en cohérence et de la bonne manière, cela peut provoquer des problèmes comme vu dans l'issue #89.
 
 ### Release, version et commit
 Tous ces termes sont complémentaires.
@@ -114,6 +119,8 @@ Un changement de version doit être fait :
   * contenu de `db/`, `js/`, `lang/`
   * une classe autochargée
   * point de configuration
+  
+Donc si une nouvelle branche de correction d'une issue est créée et qu'aucun des éléments ci-dessus n'a changé, le seul changement de version qui sera à faire est celui au moment de la fusion dans master (c'est-à-dire à la création de la nouvelle release).
 
 Le numéro de version est constitué de plusieurs champs accolés : 
 "_YYYYMMDDXX_", avec
@@ -141,14 +148,6 @@ où
 * **_Z_** sera incrémenté à chaque fusion de branche de travail
 
 Ce sera au validateur de mettre à jour la release au moment de la fusion avec la branche de production (`master` ), afin d'être en mesure de vérifier que les numéros de release choisis n'existent pas déjà dans cette branche.
-
-#### Mise à jour de upgrade.php
-
-A chaque changement de release et du numéro de version qui va avec, ne pas oublier de compléter `db/upgrade.php` si la nouvelle version/branche impacte la structure de la base de données.
-
-Par exemple, pour éviter des problèmes comme celui vu dans l'issue #89.
-
-Rappel : il est important que le numéro de version change après un changement de structure de BD, pour pouvoir utiliser la version comme critère pour déclencher ou non la mise à jour de structure nécessaire.
 
 #### Exemple
 
@@ -215,7 +214,9 @@ git pull https://github.com/toto/essai.git issue_57_bug # y-récupérer le code 
 # la suite se fait selon la procédure déjà décrite
 ```
 
-### Etiquetage de la nouvelle release sur _master_
+### Les Releases
+
+#### Etiquetage de la nouvelle release sur _master_
 
 Les commits de fusion dans la branche officielle _master_ devront faire l'objet d'un étiquetage avec le numéro de release, pour une meilleure lisibilité de l'historique principal dans Git.
 
@@ -228,14 +229,12 @@ git tag v1.4.1 -m "release v1.4.1 introduisant ..." 123456
 git push origin v1.4.1 # déclenche aussi le workflow de publication sur moodle.org
 ```
 
-### Publication d'une nouvelle release sur moodle.org
+#### Publication d'une nouvelle release sur moodle.org
 
 Depuis la realease v1.10.1 (en particulier du commit [3484cb4](https://github.com/grp-attestoodle/moodle-tool_attestoodle/commit/3484cb4ff4848062b153e4a705b8bf322470e5e8)), l'opération décrite ici **n'est plus nécessaire**. En effet, l'etiquetage de chaque release, décrit au chapitre précédent, déclenche automatiquement le workflow github `Releasing in the Plugins directory` qui créer automatiquement la nouvelle release sur [moodle.org]( https://moodle.org/plugins/tool_attestoodle).
 
-Notes : 
+Pour plus d'infos, voir la page [intégration continue](continuous_integration).
 
-* le workflow est défini dans `.github/workflows/moodle-release.yml`
-* pour plus d'info, voir [moodle-plugin-release](https://github.com/moodlehq/moodle-plugin-release)
 
 ```
    Procédure obsolète :
@@ -245,6 +244,14 @@ Notes :
    3. Se connecter sur https://moodle.org/plugins/tool_attestoodle (il faudra utiliser un compte sur la liste des 'maintainers' du plugin)
    4. Ouvrir l'onglet `Developer zone`, cliquer sur `Add a new version`
 ```
+
+### Compatibilité Moodle
+
+La liste des versions de Moodle compatibles avec Attestoodle, affichées sur la page d'accueil du plugin sur moodle.org 
+
+* dépend de la valeur de `$plugin->supported` tel que renseigné dans `version.php` du présent projet.
+* est mise à jour automatiquement lors de la publication d'une nouvelle release (d'Attestoodle). Voir chapitre sur la publication des releases, dans la présente page.
+
 
 ### Mise à jour du wiki
 
