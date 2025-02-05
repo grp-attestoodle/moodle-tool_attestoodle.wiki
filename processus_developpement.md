@@ -19,6 +19,7 @@ La présente page entends préciser la manière d'utiliser ce dépôt pour perme
 Sachez qu'un projet de test, https://github.com/grp-attestoodle/moodle-tool_attestoodle_test, existe pour disposer d'un Moodle avec lequel Attestoodle est pleinement utilisable et testable.
 
 ## Processus de développement
+
 La chronologie des opérations est décrite dans le diagramme ci-dessous. Il décrit la succession des opérations à effectuer quand un nouveau travail de développement sur le plugin est initié. Chaque travail de développement étant considéré comme étant le traitement d'une issue.
 
 Pour avoir des détails sur chacune des opérations, se reporter aux chapitres dédiés dans cette page.
@@ -48,6 +49,57 @@ Coté validateur (celui qui valide les propositions ) :
    * complément de `CHANGES.md`
 4. (web) Fermeture de l'issue concernée
 5. (cli) Etiqueter le commit de fusion avec la release (`git tag v....` et `git push v...` du tag)
+
+### Exemple de la correction de l'issue 176 qui inclut un changement au niveau langage
+
+#### Coté contributeur
+
+Dans la copie de travail locale :
+1. Creation d'une branche de travail `issue_176_enhancement`
+```
+git checkout -b issue_176_enhancement
+```
+2. Correction locale du code
+3. Mise à jour du numéro de version (dans `version.php`) de `2024101701` à `2024101702`, car ce correctif inclut le dossier `lang/`.
+4. Ajout de cette nouvelle version à l'index
+```
+git add -p *
+```
+5. Validation
+```
+git commit -m "Addition a of an additionnal check on training form to avoid having '/' character in the training name (because it leads to issue #176)"
+```
+6. Publication
+```
+git push origin issue_176_enhancement
+```
+
+Sur le dépôt github d'Attestoodle
+1. Controler le résultat de la publication (dans l'onglet [Actions](https://github.com/grp-attestoodle/moodle-tool_attestoodle/actions)) pour vérifier que les tests automatiques de l'intégration continue Moodle passent (sinon corriger et publier une nouvelle version)
+2. Faire une Pull Request depuis l'onglet [Pull Requests](https://github.com/grp-attestoodle/moodle-tool_attestoodle/pulls) sur notre nouvelle branche (issue_176_enhancement).
+
+#### Coté validateur
+
+1. Préparation acceptation de la Pull Request dans une copie de travail locale, qui inclut la branche `issue_176_enhancement` (`git fetch origin issue_176_enhancement` et `git checkout issue_176_enhancement` si besoin)
+```
+git checkout master
+git merge --no-ff --no-commit issue_176_enhancement
+```
+2. Mise à jour de `version.php`, avec 
+  * version qui passe de `2024101702` à `2025020500`
+  * release qui passe de `v1.10.5` à `v1.10.6`
+3. Documentation du changement, ajout d'un chapitre sur la nouvelle release `v1.10.6` dans `CHANGES.md`
+4. Fin de l'acceptation de la Pull Request
+```
+git add -p version.php CHANGES.md 
+git commit -m "Acceptation pull request #177"
+git push origin master
+```
+5. Mise à jour des tags
+```
+git tag v1.10.6
+git push origin v1.10.6
+```
 
 ## Concepts et règles
 
