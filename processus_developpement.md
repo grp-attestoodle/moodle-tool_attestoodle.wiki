@@ -50,7 +50,7 @@ Coté validateur (celui qui valide les propositions ) :
 4. (web) Fermeture de l'issue concernée
 5. (cli) Etiqueter le commit de fusion avec la release (`git tag v....` et `git push v...` du tag)
 
-### Exemple de la correction de l'issue 176 qui inclut un changement au niveau langage
+### Exemple de la correction de l'issue 176 qui inclut un changement au niveau langage
 
 #### Coté contributeur
 
